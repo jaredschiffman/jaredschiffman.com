@@ -46,15 +46,6 @@
           "video": "https://youtu.be/YJa1BaBaU0Y"
         },
         {
-          "name": "Jaredit",
-          "year": "1999",
-          "description": "A fully functional, OpenGL-based text and code editor, built as a simple base for more experimental text-editing projects. Features included continuous text zoom, unlimited undo, connected parentheses matching, translucent stackable windows and Python scripting.",
-          "images": [
-            "images/medialab-jareditbig.jpg"
-          ],
-          "video": null
-        },
-        {
           "name": "Scratch",
           "year": "1999",
           "description": "A study in motion, form and interaction, and an example of reactive design, in which the internal dynamics of the elements lead them from motion to rest. The participant provides the energy and direction, and the design adjusts in response until it reaches balance. The ever-present tension between person and computer creates the sense of a shared experience. It was created for the Aesthetics & Computation Group's [Organic Information](https://acg.media.mit.edu/events/adc/) exhibit at the Art Directors Club in New York City.",
@@ -159,17 +150,6 @@
             "images/medialab-sewn5.gif",
             "images/medialab-sewn6.gif",
             "images/medialab-sewn7.gif"
-          ],
-          "video": null
-        },
-        {
-          "name": "Thank You Card",
-          "year": "2000",
-          "description": "A triptych thank-you card created for a supporter of the Aesthetics & Computation Group at the request of John Maeda.",
-          "images": [
-            "images/medialab-card1.jpg",
-            "images/medialab-card2.jpg",
-            "images/medialab-card3.jpg"
           ],
           "video": null
         },
@@ -1128,7 +1108,8 @@
             "images/daydot-06-proof.png",
             "images/daydot-07-x-both-sides.png"
           ],
-          "video": null
+          "video": null,
+          "outline": true
         },
         {
           "name": "Superstructures",

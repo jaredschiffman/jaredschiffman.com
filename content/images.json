@@ -1397,18 +1397,6 @@
       "bytes": 74267
     },
     {
-      "file": "images/medialab-jareditbig.jpg",
-      "original_name": "jareditbig.jpg",
-      "alt": "Jaredit",
-      "source_url": "https://acg.media.mit.edu/people/jarfish/jareditbig.jpg",
-      "used_on": [
-        "timeline"
-      ],
-      "width": 405,
-      "height": 405,
-      "bytes": 35121
-    },
-    {
       "file": "images/medialab-honey1.gif",
       "original_name": "honey1.gif",
       "alt": "Honey",
@@ -1659,42 +1647,6 @@
       "width": 388,
       "height": 291,
       "bytes": 28224
-    },
-    {
-      "file": "images/medialab-card1.jpg",
-      "original_name": "card1.jpg",
-      "alt": "Thank You Card",
-      "source_url": "https://acg.media.mit.edu/people/jarfish/thankyoucard/card1.jpg",
-      "used_on": [
-        "timeline"
-      ],
-      "width": 400,
-      "height": 300,
-      "bytes": 27645
-    },
-    {
-      "file": "images/medialab-card2.jpg",
-      "original_name": "card2.jpg",
-      "alt": "Thank You Card",
-      "source_url": "https://acg.media.mit.edu/people/jarfish/thankyoucard/card2.jpg",
-      "used_on": [
-        "timeline"
-      ],
-      "width": 400,
-      "height": 300,
-      "bytes": 25439
-    },
-    {
-      "file": "images/medialab-card3.jpg",
-      "original_name": "card3.jpg",
-      "alt": "Thank You Card",
-      "source_url": "https://acg.media.mit.edu/people/jarfish/thankyoucard/card3.jpg",
-      "used_on": [
-        "timeline"
-      ],
-      "width": 400,
-      "height": 372,
-      "bytes": 47590
     },
     {
       "file": "images/medialab-growgram2.gif",
@@ -5775,6 +5727,18 @@
       "width": 2560,
       "height": 1600,
       "bytes": 86691
+    },
+    {
+      "file": "images/jared-bio-photo-2026-b.jpeg",
+      "original_name": "Jared Bio Photo 2026-B.jpeg",
+      "alt": "Jared Schiffman",
+      "source_url": null,
+      "used_on": [
+        "about"
+      ],
+      "width": 1254,
+      "height": 1254,
+      "bytes": 213337
     }
   ]
 }

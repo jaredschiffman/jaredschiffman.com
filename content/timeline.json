@@ -185,7 +185,7 @@
             "images/medialab-simp2.gif",
             "images/medialab-simp3.gif"
           ],
-          "video": "https://acg.media.mit.edu/people/jarfish/mobile/simp2.mov"
+          "video": "https://youtu.be/VpfGvg_TvU4"
         },
         {
           "name": "Pert",
@@ -209,7 +209,7 @@
             "images/medialab-neme4.gif",
             "images/medialab-nemelearn.gif"
           ],
-          "video": "https://acg.media.mit.edu/people/jarfish/nemulator/neme1.mov"
+          "video": "https://youtu.be/cK-YsbVxr0g"
         },
         {
           "name": "Master's Thesis: Aesthetics of Computation: Unveiling the Visual Machine",
@@ -222,7 +222,7 @@
             "images/medialab-pablo-2.png",
             "images/medialab-nerpa-1.png"
           ],
-          "video": "https://vimeo.com/398424884"
+          "video": "https://youtu.be/hF1ikOFnOeI"
         },
         {
           "name": "Atmosphere, Museum of Modern Art",
@@ -230,7 +230,6 @@
           "description": "An interactive visualization of a complex calendar system, created for the 2001 Workspheres exhibition at the Museum of Modern Art in New York. It offered an alternative to the files and windows of everyday computing: the shared schedules of everyone on a project appeared as a cloud of information flowing across a wide screen, showing how intense each project was and how the workload was spread over time. Visitors explored it by picking up one of three handheld devices and moving it through the air, with each device navigating the same information at a different scale. Magnetic sensors tracked the position and angle of each device. The project was a collaboration between the MIT Media Lab and Steelcase, led by John Maeda's Aesthetics & Computation Group with Joe Paradiso's Responsive Environments Group. I developed the ribbon calendar on the right side, which was modeled after the way DNA is packed in a cell: tightly coiled into a compact structure, with only short sections unwound at a time so they can be transcribed. I worked on the design and development with Casey Reas, Ben Fry, Golan Levin, Tom White and Elise Co.",
           "images": [
             "images/medialab-atmosphere-overview.jpg",
-            "images/medialab-atmosphere-1.jpg",
             "images/medialab-atmosphere-2.jpg",
             "images/medialab-atmosphere-station-1.jpg",
             "images/medialab-atmosphere-station-2.jpg",
@@ -243,7 +242,7 @@
     },
     {
       "name": "Potion",
-      "description": "Potion Design was an interactive design and technology studio in New York that I co-founded in 2005 with [Phillip Tiongson](https://tiongson.com/), a fellow graduate of the MIT Media Lab. We set out to free computing from the confines of the personal computer and weave it into the physical environment, where tables, walls and floors could become places for shared discovery. We created installations for museums, universities, restaurants and companies, including the National World War I Museum, the Smithsonian and Bell Labs. I helped build and lead a team of about twenty. Potion was a finalist for the National Design Award in Interaction Design in both [2009](https://www.si.edu/newsdesk/releases/cooper-hewitt-national-design-museum-announces-winners-10th-annual-national-design-awards) and [2010](https://www.si.edu/newsdesk/releases/cooper-hewitt-national-design-museum-announces-winners-and-finalists-11th-annual-national-d). Its work was profiled in [The New York Times](https://www.nytimes.com/2009/06/29/fashion/29iht-design29.html) in 2009 and [Communication Arts](https://www.commarts.com/features/potion) in 2013.",
+      "description": "Potion Design was an interactive design and technology studio in New York that I co-founded in 2005 with [Phillip Tiongson](https://tiongson.com/), a fellow graduate of the MIT Media Lab. We set out to free computing from the confines of the personal computer and weave it into the physical environment, where tables, walls and floors could become places for shared discovery. We created installations for museums, universities, restaurants and companies, including the National World War I Museum, the Smithsonian and Bell Labs. I helped build and lead a team of about twenty. Potion was a finalist for the National Design Award in Interaction Design in both [2009](https://www.si.edu/newsdesk/releases/cooper-hewitt-national-design-museum-announces-winners-10th-annual-national-design-awards) and [2010](https://www.si.edu/newsdesk/releases/cooper-hewitt-national-design-museum-announces-winners-and-finalists-11th-annual-national-d). Its work was profiled in [The New York Times](https://www.nytimes.com/2009/06/29/fashion/29iht-design29.html) in 2009 and [Communication Arts](https://www.commarts.com/features/potion) in 2013.\n\nThe projects below were all group efforts. I led their design and development alongside my partner, Phillip Tiongson. Many other talented designers and developers at Potion helped bring these projects to life.",
       "projects": [
         {
           "name": "The Pond",
@@ -734,7 +733,7 @@
     },
     {
       "name": "Perch",
-      "description": "Perch is a retail technology company that I founded in New York in 2012 and led until 2019. Its interactive displays sense when shoppers touch or pick up a product, then respond with images, video and information projected or shown around it. The idea was to infuse the traditional retail experience with lively digital media that responds to interaction with the physical products, while showing brands how people engage with them. We developed the hardware, the software and the cloud platform behind it, and worked with brands including Kate Spade, Jo Malone, Kiehl's and Levi's.",
+      "description": "Perch is a retail technology company that I founded in New York in 2012 and led until 2019. Its interactive displays sense when shoppers touch or pick up a product, then respond with images, video and information projected or shown around it. The idea was to infuse the traditional retail experience with lively digital media that responds to interaction with the physical products, while showing brands how people engage with them. We developed the hardware, the software and the cloud platform behind it, and worked with brands including Kate Spade, Jo Malone, Kiehl's and Levi's.\n\nThe projects below were also group efforts. I led their design and development, and many other talented designers and developers at Perch helped turn the ideas into working displays.",
       "projects": [
         {
           "name": "Fragrance Demo",
@@ -772,7 +771,7 @@
           "images": [
             "images/kiehls-use-copy-268.jpg"
           ],
-          "video": "https://vimeo.com/49771995"
+          "video": "https://youtu.be/bf_zsH3k3_0"
         },
         {
           "name": "Baggu Handbag Display at STORY",
@@ -861,7 +860,11 @@
             "images/perch-kate-spade-monaco-4432.jpg",
             "images/perch-kate-spade-capri.jpg"
           ],
-          "video": "https://vimeo.com/90374407"
+          "video": [
+            "https://vimeo.com/90374407",
+            "https://youtu.be/4j9XGfXD_f4",
+            "https://youtu.be/sUUs6EOPw_4"
+          ]
         },
         {
           "name": "Droid Experience, Verizon",
@@ -880,7 +883,7 @@
           "images": [
             "images/perch-target-story-photo.jpg"
           ],
-          "video": null
+          "video": "https://youtu.be/Z8dOg0rrkG0"
         },
         {
           "name": "Interactive Sunglasses Display, Sunglass Hut",
@@ -904,7 +907,7 @@
             "images/perch-shoe-vertical.jpg",
             "images/perch-shoe-vertical-2.jpg"
           ],
-          "video": null
+          "video": "https://youtu.be/izWEbu05brY"
         },
         {
           "name": "Candy Bark Table, Dylan's Candy Bar",
@@ -936,15 +939,6 @@
           "video": null
         },
         {
-          "name": "Shoe Display, GO Sport Dubai",
-          "year": "2016",
-          "description": "An interactive display for GO Sport's stores in Dubai that helps shoppers explore different models of running shoes and find the right one. It stands in the middle of a wall of shoes, between the sections for training and running. A tall screen asks, \"Are you running in the right shoe?\" and invites shoppers to have their gait analyzed in the store. On a ledge below it are four running shoes. Shoppers pick them up to learn about each model on the screen.",
-          "images": [
-            "images/img-4687.jpg"
-          ],
-          "video": null
-        },
-        {
           "name": "Tap & Try Display, Sephora",
           "year": "2017",
           "description": "An augmented reality display, made with ModiFace, that lets shoppers see how lipsticks and lashes look on them without trying samples. Shoppers pick up any lip or lash product on the display and tap it on a round scanner, which reads its RFID tag. It then appears on their own face, on a screen that works like a mirror. They can tap through other shades to compare them. Tap & Try [debuted in 2017](https://www.retaildive.com/news/sephora-opens-nyc-beauty-tip-workshop-concept-stores-debuts-tap-and-try/439533) at Sephora's two new Beauty TIP Workshop stores in Manhattan, on Fifth Avenue and 34th Street. It is part of Sephora Virtual Artist, which won a 2017 Clio in the beauty category.",
@@ -954,15 +948,6 @@
             "images/screen-shot-2017-09-07-at-3-47-44-pm.png",
             "images/perch-sephora-03.jpg",
             "images/perch-sephora-04.webp"
-          ],
-          "video": null
-        },
-        {
-          "name": "Electronics Demo",
-          "year": "2017",
-          "description": "A demonstration of an interactive electronics display. Products such as a camera and headphones rest on a low white platform, each on its own round pad, in front of an ordinary television screen. Touching or picking up a product launches its digital content on the screen, such as a video for a pair of Beats headphones alongside a description of its features. The demo was built around a Perch sensor that can be added to the back of any LCD.",
-          "images": [
-            "images/electronics-jpg-2.jpg"
           ],
           "video": null
         },
@@ -1060,7 +1045,8 @@
             "images/img-0366.png",
             "images/img-0370.png"
           ],
-          "video": "https://vimeo.com/117937043"
+          "video": "https://vimeo.com/117937043",
+          "outline": true
         },
         {
           "name": "Y = World",

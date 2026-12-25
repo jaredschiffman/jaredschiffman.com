@@ -36,7 +36,7 @@ for s in T['sections']:
         t=f' · {p["type"]}' if p.get('type') else ''
         a=lambda u:f'<a href="{e(u)}" target="_blank" rel="noopener">{e(u)}</a>'
         k=len(p['images'])
-        o.append(f'<article id="{pid(p["name"])}"><h3>{n}. {e(p["name"])}</h3><div class="meta">{e(p["year"].replace("-","–"))}{t} · {k} image{"s"*(k!=1)}</div>{paras(p["description"])}<div class="meta">Video: {a(p["video"]) if p.get("video") else "none"}</div>')
+        o.append(f'<article id="{pid(p["name"])}"><h3>{n}. {e(p["name"])}</h3><div class="meta">{e(p["year"].replace("-","–"))}{t} · {k} image{"s"*(k!=1)}</div>{paras(p["description"])}<div class="meta">Video: {" · ".join(a(v) for v in ([p["video"]] if isinstance(p["video"],str) else p["video"])) if p.get("video") else "none"}</div>')
         if p.get('link'): o.append(f'<div class="meta">Link: {a(p["link"])}</div>')
         o.append('<div class="images">')
         for i in p['images']:

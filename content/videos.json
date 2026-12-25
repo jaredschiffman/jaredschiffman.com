@@ -59,24 +59,6 @@
     "width": 1280,
     "height": 960
   },
-  "https://acg.media.mit.edu/people/jarfish/mobile/simp2.mov": {
-    "embed": null,
-    "poster": null,
-    "width": null,
-    "height": null
-  },
-  "https://acg.media.mit.edu/people/jarfish/nemulator/neme1.mov": {
-    "embed": null,
-    "poster": null,
-    "width": null,
-    "height": null
-  },
-  "https://vimeo.com/398424884": {
-    "embed": "https://player.vimeo.com/video/398424884?autoplay=1&dnt=1&transparent=0",
-    "poster": "https://i.vimeocdn.com/video/866048777-a7b13f66055fe20918f63c9185199fed13280a961d97f426047ec393deec4903-d_640",
-    "width": 1280,
-    "height": 720
-  },
   "https://vimeo.com/48456496": {
     "embed": "https://player.vimeo.com/video/48456496?autoplay=1&dnt=1&transparent=0",
     "poster": "https://i.vimeocdn.com/video/334376194-8cf3af00ec130607387e643c9f0dc9432f6afbd05df2e91dc021ce1181bc035e-d_640",
@@ -221,12 +203,6 @@
     "width": 1280,
     "height": 720
   },
-  "https://vimeo.com/49771995": {
-    "embed": "https://player.vimeo.com/video/49771995?autoplay=1&dnt=1&transparent=0",
-    "poster": "https://i.vimeocdn.com/video/385394417-7f6381e3242dec0dc7dfa1c38caf78c576f61f94a4c8dc479c546d3679be4691-d_640",
-    "width": 1280,
-    "height": 720
-  },
   "https://vimeo.com/49801658": {
     "embed": "https://player.vimeo.com/video/49801658?autoplay=1&dnt=1&transparent=0",
     "poster": "https://i.vimeocdn.com/video/385391558-70a3edd30ceadacdfd3256fd661c3a463b0692d53afa752e7e06faa21624dd77-d_640",
@@ -245,12 +221,6 @@
     "width": 1280,
     "height": 720
   },
-  "https://vimeo.com/73473522": {
-    "embed": "https://player.vimeo.com/video/73473522?autoplay=1&dnt=1&transparent=0",
-    "poster": "https://i.vimeocdn.com/video/462067981-f16d024aa37331b12fc8dac436b000f519b69642a995bcf67b35e1a7ba4506b2-d_640",
-    "width": 1280,
-    "height": 720
-  },
   "https://vimeo.com/80294884": {
     "embed": "https://player.vimeo.com/video/80294884?autoplay=1&dnt=1&transparent=0",
     "poster": "https://i.vimeocdn.com/video/458557531-f4e76d7aa4b21329ff746739451f268da1b596d3310b53a1c406e9218b692625-d_640",
@@ -266,12 +236,6 @@
   "https://vimeo.com/95339321": {
     "embed": "https://player.vimeo.com/video/95339321?autoplay=1&dnt=1&transparent=0",
     "poster": "https://i.vimeocdn.com/video/567692490-598d647bd1879c84e2cdae83fe4494408acd737fcdc224918040b0a870618145-d_640",
-    "width": 1280,
-    "height": 720
-  },
-  "https://vimeo.com/90374407": {
-    "embed": "https://player.vimeo.com/video/90374407?autoplay=1&dnt=1&transparent=0",
-    "poster": "https://i.vimeocdn.com/video/469488422-c0d076a487c99d61ea6d98300ce39933b776fa1fbd4fc1702f892e018f837e11-d_640",
     "width": 1280,
     "height": 720
   },
@@ -309,6 +273,66 @@
     "embed": "https://streamable.com/e/avx0id?autoplay=1",
     "poster": null,
     "width": 1278,
+    "height": 720
+  },
+  "https://youtu.be/VpfGvg_TvU4": {
+    "embed": "https://www.youtube-nocookie.com/embed/VpfGvg_TvU4?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1",
+    "poster": "https://i.ytimg.com/vi/VpfGvg_TvU4/hqdefault.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "https://youtu.be/cK-YsbVxr0g": {
+    "embed": "https://www.youtube-nocookie.com/embed/cK-YsbVxr0g?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1",
+    "poster": "https://i.ytimg.com/vi/cK-YsbVxr0g/hqdefault.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "https://youtu.be/hF1ikOFnOeI": {
+    "embed": "https://www.youtube-nocookie.com/embed/hF1ikOFnOeI?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1",
+    "poster": "https://i.ytimg.com/vi/hF1ikOFnOeI/hqdefault.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "https://youtu.be/bf_zsH3k3_0": {
+    "embed": "https://www.youtube-nocookie.com/embed/bf_zsH3k3_0?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1",
+    "poster": "posters/kiehls.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "https://youtu.be/4j9XGfXD_f4": {
+    "embed": "https://www.youtube-nocookie.com/embed/4j9XGfXD_f4?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1",
+    "poster": "https://i.ytimg.com/vi/4j9XGfXD_f4/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "https://youtu.be/sUUs6EOPw_4": {
+    "embed": "https://www.youtube-nocookie.com/embed/sUUs6EOPw_4?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1",
+    "poster": "https://i.ytimg.com/vi/sUUs6EOPw_4/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "https://youtu.be/Z8dOg0rrkG0": {
+    "embed": "https://www.youtube-nocookie.com/embed/Z8dOg0rrkG0?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1",
+    "poster": "https://i.ytimg.com/vi/Z8dOg0rrkG0/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "https://youtu.be/izWEbu05brY": {
+    "embed": "https://www.youtube-nocookie.com/embed/izWEbu05brY?autoplay=1&controls=0&rel=0&iv_load_policy=3&playsinline=1",
+    "poster": "https://i.ytimg.com/vi/izWEbu05brY/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "https://vimeo.com/73473522": {
+    "embed": "https://player.vimeo.com/video/73473522?autoplay=1&dnt=1&transparent=0",
+    "poster": "https://i.vimeocdn.com/video/462067981-f16d024aa37331b12fc8dac436b000f519b69642a995bcf67b35e1a7ba4506b2-d_640",
+    "width": 1280,
+    "height": 720
+  },
+  "https://vimeo.com/90374407": {
+    "embed": "https://player.vimeo.com/video/90374407?autoplay=1&dnt=1&transparent=0",
+    "poster": "https://i.vimeocdn.com/video/469488422-c0d076a487c99d61ea6d98300ce39933b776fa1fbd4fc1702f892e018f837e11-d_640",
+    "width": 1280,
     "height": 720
   }
 }

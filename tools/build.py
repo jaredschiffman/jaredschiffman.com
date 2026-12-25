@@ -7,6 +7,7 @@ Run:  python3 tools/build.py
   sips and ffmpeg when missing). The popup always shows the full-size file in images/.
 - content/videos.json holds each video's player address, size and still image.
   A video that isn't listed yet is looked up on YouTube, Vimeo or Streamable.
+  To use a different still, save it in posters/ and set that video's "poster" to it.
 """
 import json, os, re, subprocess, urllib.request
 from html import escape as e
@@ -19,6 +20,7 @@ about, timeline, personal = load('about'), load('timeline'), load('personal')
 info = {i['file']: i for i in load('images')['images']}
 videos = load('videos') if os.path.exists('content/videos.json') else {}
 
+used_videos = set()
 ROW = 150  # height of a gallery row in CSS pixels
 
 
@@ -79,13 +81,17 @@ def video(url):
 
 def gallery(project):
     name, items = e(project['name']), []
-    if project.get('video'):
-        v, first = video(project['video']), project['images'][0]
+    clips = project.get('video') or []  # one address, or a list of them
+    clips = [clips] if isinstance(clips, str) else clips
+    for n, url in enumerate(clips, 1):
+        used_videos.add(url)
+        v, first = video(url), project['images'][0]
+        which = f', video {n} of {len(clips)}' if len(clips) > 1 else ''
         w = v['width'] or info[first]['width']
         h = v['height'] or info[first]['height']
         embed = f' data-embed="{e(v["embed"])}"' if v['embed'] else ''
         items.append(
-            f'<li><a class="video" href="{e(project["video"])}" data-w="{w}" data-h="{h}"{embed} aria-label="Play video: {name}">'
+            f'<li><a class="video" href="{e(url)}" data-w="{w}" data-h="{h}"{embed} aria-label="Play video: {name}{which}">'
             f'<img src="{e(v["poster"] or quote(thumb(first)))}" width="{round(w / h * ROW)}" height="{ROW}" alt="" loading="lazy"></a></li>')
     total = len(project['images'])
     for n, file in enumerate(project['images'], 1):
@@ -156,6 +162,6 @@ page = f'''<!DOCTYPE html>
 </html>
 '''
 open('index.html', 'w').write(page)
-json.dump(videos, open('content/videos.json', 'w'), indent=2)
+json.dump({u: v for u, v in videos.items() if u in used_videos}, open('content/videos.json', 'w'), indent=2)
 used = [i for s in timeline['sections'] for p in s['projects'] for i in p['images']]
 print(f'index.html: {sum(len(s["projects"]) for s in timeline["sections"])} projects, {len(used)} images, {page.count("class=" + chr(34) + "video")} videos')

@@ -161,7 +161,7 @@ h3, footer { font-size: 22px; font-weight: 600; line-height: 1.25; letter-spacin
 .scroll:hover, .popup button:hover { background: #10a7da; color: #fff; }
 @media (hover: none) { .scroll { display: none; } }
 
-/* Personal Life */
+/* Life Story */
 .personal { columns: 2; column-gap: var(--gap); margin: clamp(40px, 5vw, 64px) 0 0; padding: 0; list-style: none; }
 .personal li { margin-bottom: 1.6em; break-inside: avoid; }
 

@@ -103,7 +103,7 @@ def section(s):
     out = [f'<section id="{slug(s["name"])}">\n<header class="intro"><h2>{e(s["name"])}</h2><div class="text">{rich(s["description"])}</div></header>']
     for p in s['projects']:
         kind = f' · {p["type"].capitalize()}' if p.get('type') else ''
-        out.append(f'<article data-name="{e(p["name"])}">\n<header><h3>{e(p["name"])}</h3><p class="year">{e(p["year"].replace("-", "–"))}{kind}</p></header>\n'
+        out.append(f'<article id="{slug(p["name"])}" data-name="{e(p["name"])}">\n<header><h3>{e(p["name"])}</h3><p class="year">{e(p["year"].replace("-", "–"))}{kind}</p></header>\n'
                    f'<div class="text">{rich(p["description"])}</div>\n{gallery(p)}\n</article>')
     return '\n'.join(out) + '\n</section>'
 

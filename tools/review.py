@@ -7,6 +7,7 @@ A=json.load(open(R+'content/about.json')); P=json.load(open(R+'content/personal.
 md=lambda t:re.sub(r'\[([^\]]+)\]\((#[a-z0-9-]+)\)',r'<a href="\2">\1</a>',ext(t))
 ext=lambda t:re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)',r'<a href="\2" target="_blank" rel="noopener">\1</a>',e(t))
 paras=lambda t,c='':''.join(f'<p class="{c}">{md(x)}</p>' if c else f'<p>{md(x)}</p>' for x in t.split('\n\n'))
+pid=lambda n:re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-')
 sid=lambda n:n.lower().replace(' ','-'); o=[]
 o.append('''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
@@ -15,7 +16,7 @@ o.append('''<!DOCTYPE html>
 body{font:16px/1.5 system-ui,sans-serif;color:#222;background:#fff;max-width:1200px;margin:0 auto;padding:24px}
 nav{position:sticky;top:0;background:#fff;padding:12px 0;border-bottom:1px solid #ccc}
 nav a{margin-right:20px}
-section{scroll-margin-top:60px}
+section,article{scroll-margin-top:60px}
 h2{margin-top:56px;font-size:28px}
 article{border-top:1px solid #ccc;padding:20px 0}
 h3{margin:0;font-size:19px}
@@ -35,7 +36,7 @@ for s in T['sections']:
         t=f' · {p["type"]}' if p.get('type') else ''
         a=lambda u:f'<a href="{e(u)}" target="_blank" rel="noopener">{e(u)}</a>'
         k=len(p['images'])
-        o.append(f'<article><h3>{n}. {e(p["name"])}</h3><div class="meta">{e(p["year"].replace("-","–"))}{t} · {k} image{"s"*(k!=1)}</div>{paras(p["description"])}<div class="meta">Video: {a(p["video"]) if p.get("video") else "none"}</div>')
+        o.append(f'<article id="{pid(p["name"])}"><h3>{n}. {e(p["name"])}</h3><div class="meta">{e(p["year"].replace("-","–"))}{t} · {k} image{"s"*(k!=1)}</div>{paras(p["description"])}<div class="meta">Video: {a(p["video"]) if p.get("video") else "none"}</div>')
         if p.get('link'): o.append(f'<div class="meta">Link: {a(p["link"])}</div>')
         o.append('<div class="images">')
         for i in p['images']:

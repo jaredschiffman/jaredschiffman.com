@@ -1,0 +1,169 @@
+{
+  "page": "perch-videos",
+  "url": "https://www.jaredschiffman.com/perch-videos",
+  "title": "PERCH VIDEOS — Jared Schiffman",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "PERCH PORTFOLIO",
+      "html": "<h1><strong> PERCH </strong>PORTFOLIO</h1><p><br></p>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=NxteEOQeX98",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=ziHpjkzBo08",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=dhDQx4XHHhE",
+      "title": null
+    },
+    {
+      "type": "text",
+      "text": "﻿",
+      "html": "<p><strong>﻿</strong><br></p>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=sc9pbJYo6wM",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/306259685",
+      "title": "Barnes & Noble Experience- PERCH"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/259403702",
+      "title": "J&J at Shoprite March 2018"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=9zWeBpJR1Vs",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=R1o7uLVte9A",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ks7KtbG0jKQ",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=tDKHQxuBsXc",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=nfzaKcsxkGg",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=xGhXoMt0p00",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=E7E65yBHcng",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=vLUX0LqJ_lQ",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=WnSRf0fiGTo",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=zjfvqcQKjpg",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=qjJj0BiiuG4",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/49771995",
+      "title": "PERCH for Kiehl's"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/133582479",
+      "title": "PERCH for Kate Spade - Rio"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/49801658",
+      "title": "Of A Kind featuring Baggu at STORY"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/95339321",
+      "title": "PERCH Nail Polish"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/50070830",
+      "title": "PERCH Roomba"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/50070832",
+      "title": "PERCH Shoes"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/50070831",
+      "title": "PERCH Perfume"
+    },
+    {
+      "type": "text",
+      "text": "All videos copyright Perch Interactive Inc.",
+      "html": "<p>All videos copyright Perch Interactive Inc.</p>",
+      "links": []
+    }
+  ]
+}

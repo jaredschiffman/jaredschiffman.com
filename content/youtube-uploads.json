@@ -1,0 +1,158 @@
+{
+  "videos": [
+    {
+      "project": "SpaceNet",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/spacenet.mp4",
+      "title": "SpaceNet (1998) - Jared Schiffman, MIT Media Lab",
+      "description": "An interactive tool for visualizing networks of information, such as human relations, related music albums or hyperlinked web pages. Users can sift through a complex network, select a node and quickly understand its relationships to other nodes.\n\nCreated by Jared Schiffman at the MIT Media Lab, 1998.",
+      "youtube_url": "https://youtu.be/GREy3Dt7zCg"
+    },
+    {
+      "project": "Turing",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/turing.mp4",
+      "title": "Turing (1999) - Jared Schiffman, MIT Media Lab",
+      "description": "An interactive visualization of Alan Turing's theoretical machine, and the first in a series of projects aimed at making programming more intuitive. Users draw the machine's states and transitions freely, then watch it read and write symbols on a tape at variable speed. It became the first of the five Visual Machine Languages in the thesis, and was used in a workshop for students at High Tech High in San Diego.\n\nCreated by Jared Schiffman at the MIT Media Lab, 1999.",
+      "youtube_url": "https://youtu.be/YJa1BaBaU0Y"
+    },
+    {
+      "project": "Plate",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/plate.mp4",
+      "title": "Plate (2000) - Jared Schiffman, MIT Media Lab",
+      "description": "A visual programming environment that breaks a text-based language into graphical plates that can only be combined in syntactically correct ways. Programs can run at full speed or be stepped through one plate at a time, with the layers of code folding back in 3D, and can be edited while running. It is the second of the five Visual Machine Languages in the thesis.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2000.",
+      "youtube_url": "https://youtu.be/zBy1EelBtOk"
+    },
+    {
+      "project": "Pablo",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/pablo.mp4",
+      "title": "Pablo (2000) - Jared Schiffman, MIT Media Lab",
+      "description": "A visual programming language based on functional dataflow. Unlike traditional dataflow environments, it shows the data itself moving along the connections as a program runs, and called functions visibly unfold beside their callers. It is the third of the five Visual Machine Languages in the thesis.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2000.",
+      "youtube_url": "https://youtu.be/9tkfZFMMPDU"
+    },
+    {
+      "project": "Nerpa",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/nerpa.mp4",
+      "title": "Nerpa (2000) - Jared Schiffman, MIT Media Lab",
+      "description": "A purely functional visual programming language in which every expression sits on the front of a two-sided plate, with its evaluated value on the back. Programs are laid out as circular trees that collapse inward as they are computed. It is the fourth of the five Visual Machine Languages in the thesis.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2000.",
+      "youtube_url": "https://youtu.be/5XPJHIS2qVQ"
+    },
+    {
+      "project": "Reverie",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/reverie.mp4",
+      "title": "Reverie (2000) - Jared Schiffman, MIT Media Lab",
+      "description": "A micro-computing machine designed for an art gallery setting. It runs a thirty-two line program in which each line holds one of thirty-two values. A rotating beam traces an arc from the current line's value to select the next line, and the process repeats endlessly. It is the fifth of the Visual Machine Languages in the thesis.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2000.",
+      "youtube_url": "https://youtu.be/qQsMe9LTTTY"
+    },
+    {
+      "project": "Honey",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/honey.mp4",
+      "title": "Honey (2000) - Jared Schiffman, MIT Media Lab",
+      "description": "A visual experiment involving amorphous, cell-like shapes.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2000.",
+      "youtube_url": "https://youtu.be/JrTDrmBPUKg"
+    },
+    {
+      "project": "Scratch",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/scratch.mp4",
+      "title": "Scratch (2000) - Jared Schiffman, MIT Media Lab",
+      "description": "A study in motion, form and interaction, created for the Aesthetics & Computation Group's Organic Information exhibit.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2000.",
+      "youtube_url": "https://youtu.be/XHZwAETG4LM"
+    },
+    {
+      "project": "Growgram",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/growgram.mp4",
+      "title": "Growgram (2000) - Jared Schiffman, MIT Media Lab",
+      "description": "A 3D sculptural sketching system for laying out the paths of a program.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2000.",
+      "youtube_url": "https://youtu.be/SkIynVmmuyQ"
+    },
+    {
+      "project": "Petri",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/petri.mp4",
+      "title": "Petri (2000) - Jared Schiffman, MIT Media Lab",
+      "description": "A simulation of a multi-layer ecosystem that lets students experiment with how species interact.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2000.",
+      "youtube_url": "https://youtu.be/5hdWkV6nCwY"
+    },
+    {
+      "project": "Mobile",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/mobile.mp4",
+      "title": "Mobile (2001) - Jared Schiffman, MIT Media Lab",
+      "description": "An implementation of the Conditional Change Feedback model, a minimal model of computation built on three processes: making a change in a material, making that change conditional, and feeding the result back in as the next input.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2001.",
+      "youtube_url": null
+    },
+    {
+      "project": "Nemulator",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/nemulator.mp4",
+      "title": "Nemulator (2001) - Jared Schiffman, MIT Media Lab",
+      "description": "A neuron-growth simulation for learning about learning, built as a project for Marvin Minsky's Society of Mind course. It was designed as an experiment to better understand how self-organizing networks form. Neurons grow toward each other by following the gradients of virtual scents emitted by other neurons, based on theories about how real neurons form and grow toward active signals in the brain. Created with Tom White and Max Van Kleek, with visualizations by Jared Schiffman.\n\nMade at the MIT Media Lab, 2001.",
+      "youtube_url": null
+    },
+    {
+      "project": "Aesthetics of Computation: Unveiling the Visual Machine",
+      "file": "~/Claude Depot/jaredschiffman.com-videos/visual-machine-series.mp4",
+      "title": "Aesthetics of Computation: Unveiling the Visual Machine (2001)",
+      "description": "Master's thesis, advised by John Maeda. It proposes the Visual Machine Model, a new approach to visual programming languages that makes computation itself visible and therefore more accessible. Five working languages were designed and built to explore the model: Turing, Plate, Pablo, Nerpa and Reverie.\n\nCreated by Jared Schiffman at the MIT Media Lab, 2001.",
+      "youtube_url": null
+    },
+    {
+      "project": "Fragrance Table, Kiehl's",
+      "file": "~/Downloads/PERCH/videos/PERCH for KIEHLS.mov",
+      "title": "Fragrance Table, Kiehl's (2012) - Perch Interactive",
+      "description": "An interactive table for the launch of Kiehl's Aromatic Blends, a line of fragrances each inspired by an exotic destination. When a customer picks up a bottle, a small biplane flies across a projected map to the country it comes from, followed by an animation of the flowers and fruits in the scent.\n\nCreated by Perch Interactive, 2012.",
+      "youtube_url": null
+    },
+    {
+      "project": "Fragrance Demo",
+      "file": "~/Downloads/PERCH/videos/PERCH PERFUME.mp4",
+      "title": "Fragrance Demo (2012) - Perch Interactive",
+      "description": "A demonstration of how a display can convey emotion as well as information. Touching a perfume bottle releases a flurry of flower petals related to its ingredients, accompanied by a few notes of music.\n\nCreated by Perch Interactive, 2012.",
+      "youtube_url": null
+    },
+    {
+      "project": "Jewelry Display, BaubleBar",
+      "file": "~/Downloads/PERCH/videos/PERCH at BAUBLEBAR.mp4",
+      "title": "Jewelry Display, BaubleBar (2013) - Perch Interactive",
+      "description": "An interactive table for BaubleBar's pop-up store in New York's Soho, and the first Perch to showcase jewelry. It brings the brand's digital and social media content into the store, appearing around each piece as customers touch it.\n\nCreated by Perch Interactive, 2013.",
+      "youtube_url": null
+    },
+    {
+      "project": "Kate Spade Destination Table",
+      "file": "~/Downloads/PERCH/videos/PERCH KATE SPADE CAPRI.mp4",
+      "title": "Kate Spade Destination Table: Capri (2014) - Perch Interactive",
+      "description": "An interactive table for Kate Spade's Fifth Avenue store in New York, part of a year-long campaign that brought a new travel destination into the store each month, including Capri, Monaco, Rio and Buenos Aires. In the whale-themed Monaco edition, picking up the shoe revealed a slot machine that mixed and matched summer outfits. The toucan-rich Rio edition included a scrolling Instagram feed and a patch of sand where shoppers could dig for treasures.\n\nCreated by Perch Interactive, 2014.",
+      "youtube_url": null
+    },
+    {
+      "project": "Kate Spade Destination Table",
+      "file": "~/Downloads/PERCH/videos/PERCH KATE SPADE RIO.mp4",
+      "title": "Kate Spade Destination Table: Rio (2014) - Perch Interactive",
+      "description": "An interactive table for Kate Spade's Fifth Avenue store in New York, part of a year-long campaign that brought a new travel destination into the store each month, including Capri, Monaco, Rio and Buenos Aires. In the whale-themed Monaco edition, picking up the shoe revealed a slot machine that mixed and matched summer outfits. The toucan-rich Rio edition included a scrolling Instagram feed and a patch of sand where shoppers could dig for treasures.\n\nCreated by Perch Interactive, 2014.",
+      "youtube_url": null
+    },
+    {
+      "project": "Kate Spade Destination Table",
+      "file": "~/Downloads/PERCH/videos/PERCH KATE SPADE BUENO AIRES.mp4",
+      "title": "Kate Spade Destination Table: Buenos Aires (2014) - Perch Interactive",
+      "description": "An interactive table for Kate Spade's Fifth Avenue store in New York, part of a year-long campaign that brought a new travel destination into the store each month, including Capri, Monaco, Rio and Buenos Aires. In the whale-themed Monaco edition, picking up the shoe revealed a slot machine that mixed and matched summer outfits. The toucan-rich Rio edition included a scrolling Instagram feed and a patch of sand where shoppers could dig for treasures.\n\nCreated by Perch Interactive, 2014.",
+      "youtube_url": null
+    },
+    {
+      "project": "Target Interactive Shelf at STORY",
+      "file": "~/Downloads/PERCH/videos/PERCH at STORY with TARGET.mp4",
+      "title": "Target Interactive Shelf at STORY (2014) - Perch Interactive",
+      "description": "A vertical interactive display for STORY's Home for the Holidays shop in New York. A digital screen sits behind shelves of Target home products and brings them to life as shoppers pick them up.\n\nCreated by Perch Interactive, 2014.",
+      "youtube_url": null
+    },
+    {
+      "project": "Vertical Shoe Display Demo",
+      "file": "~/Downloads/PERCH/videos/PERCH SHOES VERTICAL.mp4",
+      "title": "Vertical Shoe Display Demo (2015) - Perch Interactive",
+      "description": "A demonstration of a vertical Perch display for women's shoes. The shoes sit on glass shelves in front of a tall digital image, and picking one up brings up its details and suggestions for what to wear with it.\n\nCreated by Perch Interactive, 2015.",
+      "youtube_url": null
+    },
+    {
+      "project": "Makeup Demo",
+      "file": "~/Downloads/PERCH/videos/PERCH MAKEUP DEMO.mp4",
+      "title": "Makeup Demo (2015) - Perch Interactive",
+      "description": "A demonstration of a small vertical Perch display for a spring makeup collection. Touching a product changes the screen above it to show looks and details for that product.\n\nCreated by Perch Interactive, 2015.",
+      "youtube_url": null
+    }
+  ]
+}

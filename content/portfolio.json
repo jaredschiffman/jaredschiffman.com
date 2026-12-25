@@ -1,0 +1,450 @@
+{
+  "page": "portfolio",
+  "url": "https://www.jaredschiffman.com/work",
+  "title": "PORTFOLIO — Jared Schiffman",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "PORTFOLIO\n\nThis portfolio features work from my time at the MIT Media Lab (1999-2001), from my fourteen years at Potion (2005-12) and then Perch (2012-19), and from independent projects that I have completed along the way. I have been fortunate in my career to work with many brilliant colleagues, including graphic designers, software developers, project managers and others. All of the projects in this portfolio, with the exception of my Media Lab work, are the result of collaboration of many individuals on teams that I have led. For all of these projects, I led the conceptual design, interactive design and software development. Please see additional details within each project description. My complete portfolio can be found here.\n\nAesthetics of Computation – Visual Machine Series\nMIT Media Lab, 1999-2001\nMy thesis work at the Media Lab consisted of a series of visual programming languages that emphasized not only the visual construction of code but also its execution. All of the languages were built around the idea of a machine that could be constructed visually (rather than typed) and then opened up and inspected as it operated. The more playful languages included a Turing machine that could be sketched freely and a digital processor driven by the hand of an analog clock. The most developed project in the series, Plate, was a combination textual and visual language in which the syntactical elements could be manipulated as objects. Plate execution took place in 3D, with each layer folding outward as it was interpreted. Plate was a predecessor to Scratch.",
+      "html": "<h1>PORTFOLIO</h1><p><br>This portfolio features work from my time at the MIT Media Lab (1999-2001), from my fourteen years at <a href=\"https://www.potiondesign.com/\">Potion</a> (2005-12) and then <a href=\"https://www.perchinteractive.com/\">Perch</a> (2012-19), and from independent projects that I have completed along the way. I have been fortunate in my career to work with many brilliant colleagues, including graphic designers, software developers, project managers and others. All of the projects in this portfolio, with the exception of my Media Lab work, are the result of collaboration of many individuals on teams that I have led. For all of these projects, I led the conceptual design, interactive design and software development. Please see additional details within each project description. My complete portfolio can be found <a href=\"https://www.jaredschiffman.com/\">here</a>.<br><br></p><p><strong>Aesthetics of Computation – Visual Machine Series<br>MIT Media Lab, 1999-2001</strong><br>My thesis work at the Media Lab consisted of a series of visual programming languages that emphasized not only the visual construction of code but also its execution. All of the languages were built around the idea of a machine that could be constructed visually (rather than typed) and then opened up and inspected as it operated. The more playful languages included a Turing machine that could be sketched freely and a digital processor driven by the hand of an analog clock. The most developed project in the series, Plate, was a combination textual and visual language in which the syntactical elements could be manipulated as objects. Plate execution took place in 3D, with each layer folding outward as it was interpreted. Plate was a predecessor to Scratch.</p>",
+      "links": [
+        {
+          "text": "Potion",
+          "url": "https://www.potiondesign.com/"
+        },
+        {
+          "text": "Perch",
+          "url": "https://www.perchinteractive.com/"
+        },
+        {
+          "text": "here",
+          "url": "https://www.jaredschiffman.com/"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/plate1.jpg",
+          "alt": "plate1.jpg"
+        },
+        {
+          "image": "images/plate3.jpg",
+          "alt": "plate3.jpg"
+        },
+        {
+          "image": "images/plate7.jpg",
+          "alt": "plate7.jpg"
+        },
+        {
+          "image": "images/reverie1.gif",
+          "alt": "reverie1.gif"
+        },
+        {
+          "image": "images/reverie2.gif",
+          "alt": "reverie2.gif"
+        },
+        {
+          "image": "images/reverie3.gif",
+          "alt": "reverie3.gif"
+        },
+        {
+          "image": "images/turing002.gif",
+          "alt": "turing002.gif"
+        },
+        {
+          "image": "images/turing007.gif",
+          "alt": "turing007.gif"
+        },
+        {
+          "image": "images/turing006.gif",
+          "alt": "turing006.gif"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Star Spangled Banner at the National Museum of American History\nPotion, 2009\nOne of Potion's first projects was an interactive replica of the original State Spangled Banner. The fifteen foot table presented a sliding section of the flag at one-to-one scale. The design intent of this project was to create an experience that was simple, robust, respectful and accessible. Visitors are able to see the flag up close and can touch hotspots to learn more about its fascinating story and its place in American history. The project required so many pixels that the museum had to re-photograph the flag to support the resolution. The exhibit at the Smithsonian where the flag resides sees over five million visitors per year.",
+      "html": "<p> </p><p><strong>Star Spangled Banner at the National Museum of American History<br>Potion, 2009</strong><br>One of Potion's first projects was an interactive replica of the original State Spangled Banner. The fifteen foot table presented a sliding section of the flag at one-to-one scale. The design intent of this project was to create an experience that was simple, robust, respectful and accessible. Visitors are able to see the flag up close and can touch hotspots to learn more about its fascinating story and its place in American history. The project required so many pixels that the museum had to re-photograph the flag to support the resolution. The exhibit at the Smithsonian where the flag resides sees over five million visitors per year.</p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/projectimage515.jpg",
+          "alt": "projectImage515.jpg"
+        },
+        {
+          "image": "images/projectimage5-228.jpg",
+          "alt": "projectImage5-228.jpg"
+        },
+        {
+          "image": "images/projectimage612.jpg",
+          "alt": "projectImage612.jpg"
+        },
+        {
+          "image": "images/projectimage223.jpg",
+          "alt": "projectImage223.jpg"
+        },
+        {
+          "image": "images/projectimage124.jpg",
+          "alt": "projectImage124.jpg"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Memory Pool at the Los Angeles Museum of the Holocaust\nPotion, 2010\nWhen the Los Angeles Museum of the Holocaust opened the doors of its new building in 2010, it did so with a unique premise—to tell the story of the Holocaust without an interpretational bias. The museum wanted to present the lives of both the Holocaust's victims and survivors in the most literal terms possible. To help fulfill this goal, Potion designed, developed and constructed an interactive installation that occupies the center of the museum's first exhibit. The Memory Pool illuminates the stories of Jews and other minorities as they lived prior to the Holocaust. These stories emerge as photographs on the surface of the table, as if floating in a pool of water. Visitors see people playing sports, going to school, celebrating weddings, and socializing with friends. By touching these images and pulling them towards the edge of the table, visitors learn about the lives behind the faces in the photos. As images in the Memory Pool eventually float away and fade back into darkness, they foreshadow the grim realities of the Holocaust revealed in the subsequent rooms of the museum.",
+      "html": "<p> </p><p><strong>Memory Pool at the Los Angeles Museum of the Holocaust<br>Potion, 2010</strong><br>When the Los Angeles Museum of the Holocaust opened the doors of its new building in 2010, it did so with a unique premise—to tell the story of the Holocaust without an interpretational bias. The museum wanted to present the lives of both the Holocaust's victims and survivors in the most literal terms possible. To help fulfill this goal, Potion designed, developed and constructed an interactive installation that occupies the center of the museum's first exhibit. The Memory Pool illuminates the stories of Jews and other minorities as they lived prior to the Holocaust. These stories emerge as photographs on the surface of the table, as if floating in a pool of water. Visitors see people playing sports, going to school, celebrating weddings, and socializing with friends. By touching these images and pulling them towards the edge of the table, visitors learn about the lives behind the faces in the photos. As images in the Memory Pool eventually float away and fade back into darkness, they foreshadow the grim realities of the Holocaust revealed in the subsequent rooms of the museum.</p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/projectimage5-242.jpg",
+          "alt": "projectImage5-242.jpg"
+        },
+        {
+          "image": "images/projectimage25.jpg",
+          "alt": "projectImage25.jpg"
+        },
+        {
+          "image": "images/projectimage33.jpg",
+          "alt": "projectImage33.jpg"
+        },
+        {
+          "image": "images/projectimage5-222.jpg",
+          "alt": "projectImage5-222.jpg"
+        },
+        {
+          "image": "images/projectimage15.jpg",
+          "alt": "projectImage15.jpg"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Global Whiteboard at Bell Labs\nPotion, 2011\nSince the institution's inception, the librarians at Bell Labs have recorded all the work generated by the scientists and researchers to date. When computers arrived on the scene, these records took the form of a database that is continually updated. Until recently, this database of over 80,000 publications and 25,000 patents had never been visualized or made public in an accessible way. This was the task given to Potion for the renovation of Bell Labs' lobby in 2011. Working directly with computer scientists at Bell Labs, Potion first regularized the database. We then designed and developed a 40' foot long interactive, pen-based mural that allows both employees and visitors to explore the entire database via an approachable and intuitive interface. Users can view the details of an article and then, by double tapping on it, cause the software to spawn a cloud of articles related by keyword, author and date. The software allows users to quickly explore a wide swath of research, revealing hundreds of articles at a time, and then focus in on the material that sparks their interest.",
+      "html": "<p> </p><p><strong>Global Whiteboard at Bell Labs<br>Potion, 2011</strong><br>Since the institution's inception, the librarians at Bell Labs have recorded all the work generated by the scientists and researchers to date. When computers arrived on the scene, these records took the form of a database that is continually updated. Until recently, this database of over 80,000 publications and 25,000 patents had never been visualized or made public in an accessible way. This was the task given to Potion for the renovation of Bell Labs' lobby in 2011. Working directly with computer scientists at Bell Labs, Potion first regularized the database. We then designed and developed a 40' foot long interactive, pen-based mural that allows both employees and visitors to explore the entire database via an approachable and intuitive interface. Users can view the details of an article and then, by double tapping on it, cause the software to spawn a cloud of articles related by keyword, author and date. The software allows users to quickly explore a wide swath of research, revealing hundreds of articles at a time, and then focus in on the material that sparks their interest.</p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/projectimage6.jpg",
+          "alt": "projectImage6.jpg"
+        },
+        {
+          "image": "images/projectimage41.jpg",
+          "alt": "projectImage41.jpg"
+        },
+        {
+          "image": "images/projectimage5.jpg",
+          "alt": "projectImage5.jpg"
+        },
+        {
+          "image": "images/projectimage5-22.jpg",
+          "alt": "projectImage5-22.jpg"
+        },
+        {
+          "image": "images/projectimage23.jpg",
+          "alt": "projectImage23.jpg"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "NOVIY (Moscow)\nPotion, 2011\nHaving designed and developed the first interactive bar surfaces in New York City at Clo and the St Regis, Potion was approached by a Russian restauranteur to build an entirely digital restaurant in Moscow. The restaurant was called NOVIY, an idiomatic offshoot of the word \"new\" in Russian. We worked alongside the restaurant's designer, famed Russian architect Alexander Brodsky, to conceive and implement a set of reactive and interactive installations throughout the restaurant. As guests enter, they are bathed in the light of a reactive walkway reflecting the ceiling's linear planks of old Russian barn wood. Prior to seating, guests walk by a 30' foot mural depicting strips of French and Russian art deco posters peeling off the wall in a never-ending sequence of digital deterioration. Once seated at one of the restaurant’s twenty-four concrete tables, guests encounter a pristine concrete surface that slowly erodes, cracks and sprouts flowers over the course of the night. At these interactive dining tables, diners may view the entire food and beverage menu, play a simple game similar to air hockey or apply watercolor to Russian etchings by tapping their fingers. A fifth feature allowed guests to send postcards with preset messages to any seat in the restaurant. Fortunately, the social experiment enabled by this feature resulted in only positive encounters.",
+      "html": "<p> </p><p><strong>NOVIY (Moscow)<br>Potion, 2011</strong><br>Having designed and developed the first interactive bar surfaces in New York City at Clo and the St Regis, Potion was approached by a Russian restauranteur to build an entirely digital restaurant in Moscow. The restaurant was called NOVIY, an idiomatic offshoot of the word \"new\" in Russian. We worked alongside the restaurant's designer, famed Russian architect Alexander Brodsky, to conceive and implement a set of reactive and interactive installations throughout the restaurant. As guests enter, they are bathed in the light of a reactive walkway reflecting the ceiling's linear planks of old Russian barn wood. Prior to seating, guests walk by a 30' foot mural depicting strips of French and Russian art deco posters peeling off the wall in a never-ending sequence of digital deterioration. Once seated at one of the restaurant’s twenty-four concrete tables, guests encounter a pristine concrete surface that slowly erodes, cracks and sprouts flowers over the course of the night. At these interactive dining tables, diners may view the entire food and beverage menu, play a simple game similar to air hockey or apply watercolor to Russian etchings by tapping their fingers. A fifth feature allowed guests to send postcards with preset messages to any seat in the restaurant. Fortunately, the social experiment enabled by this feature resulted in only positive encounters.</p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/projectimage43-2.jpg",
+          "alt": "projectImage43.jpg"
+        },
+        {
+          "image": "images/projectimage12.jpg",
+          "alt": "projectImage12.jpg"
+        },
+        {
+          "image": "images/projectimage13.jpg",
+          "alt": "projectImage13.jpg"
+        },
+        {
+          "image": "images/projectimage52.jpg",
+          "alt": "projectImage52.jpg"
+        },
+        {
+          "image": "images/projectimage6-26.jpg",
+          "alt": "projectImage6-26.jpg"
+        },
+        {
+          "image": "images/projectimage42.jpg",
+          "alt": "projectImage42.jpg"
+        },
+        {
+          "image": "images/projectimage5-221.jpg",
+          "alt": "projectImage5-221.jpg"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Shop Life Counter at The Tenement Museum\nPotion, 2012\nThe New York Tenement Museum is located in the Lower East Side of New York, a neighborhood that was home to waves of immigrants from multiple countries. The Museum is a preserved tenement building that once housed a store on the ground floor. The Shop Life experience at the Museum exists at the intersection of culture and commerce. Working closely with the Museum, Potion designed an interactive counter where products tell the stories of the shops that once sold them. The Shop Life counter is the first interactive installation ever incorporated into the historic museum. The design challenge was several-fold: to create an experience within the educator-led tour; to engineer an installation that disappeared into the vintage decor, and to script a sequence that led visitors from tangible products to an understanding of the store’s role in the immigrant neighborhood. The resulting installation is a 24' counter capable of hosting fifteen visitors. Vintage products chosen by the visitors reveal photos, videos, maps, and oral histories that altogether tell the fascinating stories of Shop Life on the Lower East Side.",
+      "html": "<p> </p><p><strong>Shop Life Counter at The Tenement Museum<br>Potion, 2012</strong><br>The New York Tenement Museum is located in the Lower East Side of New York, a neighborhood that was home to waves of immigrants from multiple countries. The Museum is a preserved tenement building that once housed a store on the ground floor. The Shop Life experience at the Museum exists at the intersection of culture and commerce. Working closely with the Museum, Potion designed an interactive counter where products tell the stories of the shops that once sold them. The Shop Life counter is the first interactive installation ever incorporated into the historic museum. The design challenge was several-fold: to create an experience within the educator-led tour; to engineer an installation that disappeared into the vintage decor, and to script a sequence that led visitors from tangible products to an understanding of the store’s role in the immigrant neighborhood. The resulting installation is a 24' counter capable of hosting fifteen visitors. Vintage products chosen by the visitors reveal photos, videos, maps, and oral histories that altogether tell the fascinating stories of Shop Life on the Lower East Side.</p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/ten-05-1.jpg",
+          "alt": "TEN_05-1.jpg"
+        },
+        {
+          "image": "images/ten-03-copy.jpg",
+          "alt": "TEN_03-copy.jpg"
+        },
+        {
+          "image": "images/03-shop-life-merit-award-2013.jpg",
+          "alt": "03-shop-life-merit-award-2013.jpg"
+        },
+        {
+          "image": "images/ten-04.jpg",
+          "alt": "TEN_04.jpg"
+        },
+        {
+          "image": "images/ten-02.jpg",
+          "alt": "TEN_02.jpg"
+        },
+        {
+          "image": "images/table-withobjects.jpg",
+          "alt": "table_withobjects.jpg"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Future Energy at the Museum of Science & Industry\nPotion, 2013\nThe Future Energy exhibit at Chicago's Museum of Science & Industry was my last project at Potion and is Potion's largest and most complex project to date. The exhibit, which focuses on modern energy consumption and production, is built around five multiuser interactive stations connected by a monolithic \"scoreboard\" that all can see. Future Energy is a timed exhibit that lasts forty minutes and is designed for an entire class (up to thirty students) to experience together. Classes split up into five teams that rotate through the five interactive experiences, competing for the prize of greatest energy saver. The unique conceit of this highly engaging exhibit is that energy is made visible, providing children a concrete representation of an entity they often hear about, but never see. I led the visual design and software development and worked with the museum's educators, exhibit designers and fabricators to turn the concept into a reality.",
+      "html": "<p> </p><p><strong>Future Energy at the Museum of Science &amp; Industry</strong><strong><br></strong><strong>Potion, 2013</strong><br>The Future Energy exhibit at Chicago's Museum of Science &amp; Industry was my last project at Potion and is Potion's largest and most complex project to date. The exhibit, which focuses on modern energy consumption and production, is built around five multiuser interactive stations connected by a monolithic \"scoreboard\" that all can see. Future Energy is a timed exhibit that lasts forty minutes and is designed for an entire class (up to thirty students) to experience together. Classes split up into five teams that rotate through the five interactive experiences, competing for the prize of greatest energy saver. The unique conceit of this highly engaging exhibit is that energy is made visible, providing children a concrete representation of an entity they often hear about, but never see. I led the visual design and software development and worked with the museum's educators, exhibit designers and fabricators to turn the concept into a reality. </p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/04-msi-0.jpg",
+          "alt": "04_msi_0.jpg"
+        },
+        {
+          "image": "images/9-c.jpg",
+          "alt": "9_c.jpg"
+        },
+        {
+          "image": "images/5.jpg",
+          "alt": "5.jpg"
+        },
+        {
+          "image": "images/4-c.jpg",
+          "alt": "4_c.jpg"
+        },
+        {
+          "image": "images/6-1.jpg",
+          "alt": "6-1.jpg"
+        },
+        {
+          "image": "images/2.jpg",
+          "alt": "2.jpg"
+        },
+        {
+          "image": "images/futureenergy-schoolgroup-0156.jpg",
+          "alt": "futureenergy-schoolgroup-0156.jpg"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Perch Interactive\n2012-2019\nIn 2012, I began a side project at Potion to develop a platform for interactive retail display that we called PERCH. When the project began attracting attention, we spun it off into a separate company of the same name. The idea for PERCH was quite simple – it involved the juxtaposition of physical products and digital media surfaces in retail environments. The surrounding digital media would provide both a visual context for the product and a space for product information once the product had been picked up. Research on consumer behavior confirmed that picking up a product leads to a significantly higher rate of purchase. With this insight in mind, we designed and developed a hardware and software platform that encourages this very behavior and senses its occurrence utilizing computer vision techniques paired with a robust 3D sensor. On top of the platform, we built the PERCH Cloud, a Cloud-based system for distributing the digital content to stores and for recording the vast amount of interaction data generated by the individual displays in stores. The product-level analytics resulting from the interaction data is entirely unique in the retail sector. Presently, the PERCH platform exists in both horizontal and vertical form factors and has been used by major retailers and brands including Kate Spade, Jo Malone, Macy’s, Johnson & Johnson and Nestle.\n\nJo Malone Interactive Retail Fragrance Cabinet\nPerch, 2016",
+      "html": "<p> </p><p><strong>Perch Interactive<br>2012-2019</strong><br>In 2012, I began a side project at Potion to develop a platform for interactive retail display that we called PERCH. When the project began attracting attention, we spun it off into a separate company of the same name. The idea for PERCH was quite simple – it involved the juxtaposition of physical products and digital media surfaces in retail environments. The surrounding digital media would provide both a visual context for the product and a space for product information once the product had been picked up. Research on consumer behavior confirmed that picking up a product leads to a significantly higher rate of purchase. With this insight in mind, we designed and developed a hardware and software platform that encourages this very behavior and senses its occurrence utilizing computer vision techniques paired with a robust 3D sensor. On top of the platform, we built the PERCH Cloud, a Cloud-based system for distributing the digital content to stores and for recording the vast amount of interaction data generated by the individual displays in stores. The product-level analytics resulting from the interaction data is entirely unique in the retail sector. Presently, the PERCH platform exists in both horizontal and vertical form factors and has been used by major retailers and brands including Kate Spade, Jo Malone, Macy’s, Johnson &amp; Johnson and Nestle.</p><p><strong>Jo Malone Interactive Retail Fragrance Cabinet<br>Perch, 2016</strong></p>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=ziHpjkzBo08",
+      "title": null,
+      "thumbnail": "images/jo-malone.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Sunglass Hut Interactive Retail Product Display\nPerch, 2015",
+      "html": "<p><strong>Sunglass Hut Interactive Retail Product Display<br>Perch, 2015</strong></p>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=R1o7uLVte9A",
+      "title": null,
+      "thumbnail": "images/1-sunglass-photo.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Interactive Retail Watch Case\nPerch, 2018",
+      "html": "<p><strong>Interactive Retail Watch Case<br>Perch, 2018</strong></p>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ks7KtbG0jKQ",
+      "title": null,
+      "thumbnail": "images/perch-watch-case-image.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Interactive Retail Electronics Display\nPerch 2017",
+      "html": "<p><strong>Interactive Retail Electronics Display</strong><br><strong>Perch 2017</strong></p>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=qjJj0BiiuG4",
+      "title": null,
+      "thumbnail": "images/electronics-jpg-2.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Macys Interactive Retail Fragrance Display\nPerch, 2019",
+      "html": "<p><strong>Macys Interactive Retail Fragrance Display<br>Perch, 2019</strong></p>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=NxteEOQeX98",
+      "title": null
+    },
+    {
+      "type": "text",
+      "text": "Popplet\n2011\nIn 2011, I conceived of an operating system for a digital whiteboard. It would enable capturing ideas, making connections between them and collaborative construction of an idea board. The end result of this process was Popplet, a website and iPad app, that performs all of the tasks mentioned above. While the initial audience for the product was creative offices, the ultimate audience turned out to be the educational community. Educators quickly adopted Popplet, using it with students of all ages in a thousand different ways – to collaboratively construct historical events, conduct pre-writing activities, collect scientific facts, generate foreign language vocabulary charts and brainstorm ideas for plays. The web-based version of Popplet has over 2.6 million live boards and the iPad app has been downloaded over 18 million times. Popplet has received numerous educational technology awards and is regularly featured by Apple in the AppStore’s education category.",
+      "html": "<p><strong>Popplet<br>2011</strong><br>In 2011, I conceived of an operating system for a digital whiteboard. It would enable capturing ideas, making connections between them and collaborative construction of an idea board. The end result of this process was Popplet, a website and iPad app, that performs all of the tasks mentioned above. While the initial audience for the product was creative offices, the ultimate audience turned out to be the educational community. Educators quickly adopted Popplet, using it with students of all ages in a thousand different ways – to collaboratively construct historical events, conduct pre-writing activities, collect scientific facts, generate foreign language vocabulary charts and brainstorm ideas for plays. The web-based version of Popplet has over 2.6 million live boards and the iPad app has been downloaded over 18 million times. Popplet has received numerous educational technology awards and is regularly featured by Apple in the AppStore’s education category.</p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/img-school-final-use.jpg",
+          "alt": "IMG_School_Final_USE.jpg"
+        },
+        {
+          "image": "images/img-work-final-use.jpg",
+          "alt": "IMG_Work_Final_USE.jpg"
+        },
+        {
+          "image": "images/jordens-uppkomst.jpg",
+          "alt": "Jordens-Uppkomst.jpg"
+        },
+        {
+          "image": "images/screen-shot-2011-08-12-at-11-45-38-am.png",
+          "alt": "Screen shot 2011-08-12 at 11.45.38 AM.png"
+        },
+        {
+          "image": "images/screenshot-2013-11-20-15-59-53.png",
+          "alt": "screenshot-2013-11-20-15-59-53.png"
+        },
+        {
+          "image": "images/picture-94.png",
+          "alt": "Picture-94.png"
+        },
+        {
+          "image": "images/popplet21.png",
+          "alt": "popplet21.png"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Grow Grammar\n2015\nIn late 2014, I worked with a graphic designer and software developer to resurrect a project that I had conceived at the Media Lab and to bring it to market. Grow Grammar, an app available in the AppStore, is a playful tool to help children learn grammar by constructing sentences using an interactive tree structure. The method of teaching is derived and simplified from the tree structures used in traditional sentence diagramming. Students begin at the \"root\" of the sentence, with the single green \"sentence\" node. Tapping on this node reveals a noun phrase on the left (the subject of the sentence) and a verb phrases on the right (the sentence's predicate). From here, they tap again until they reach the leaves of the tree, the parts of speech, and are provided with a curated list of several hundred words to choose from. Within minutes, students have completed their first sentences and are on to their second and third. The app also has a challenge mode that works in the opposite direction. Students are provided pre-written sentences and are tasked with building the grammatical structures that support them. Having gone through the creative process of building their own sentences, these challenges are quickly mastered by the students who reconstruct the process in their minds and then realize the necessary sequence in the app. Although this app is only recently available, it has already received exceptionally positive reviews from multiple educational technology websites. In addition, I witnessed firsthand a group of twenty fifth-graders proceed from the first level to the last in a one hour window, having never seen or touched the app beforehand. And, they had a boatload of fun in the process.",
+      "html": "<p><strong>Grow Grammar<br>2015</strong><br>In late 2014, I worked with a graphic designer and software developer to resurrect a project that I had conceived at the Media Lab and to bring it to market. Grow Grammar, an app available in the AppStore, is a playful tool to help children learn grammar by constructing sentences using an interactive tree structure. The method of teaching is derived and simplified from the tree structures used in traditional sentence diagramming. Students begin at the \"root\" of the sentence, with the single green \"sentence\" node. Tapping on this node reveals a noun phrase on the left (the subject of the sentence) and a verb phrases on the right (the sentence's predicate). From here, they tap again until they reach the leaves of the tree, the parts of speech, and are provided with a curated list of several hundred words to choose from. Within minutes, students have completed their first sentences and are on to their second and third. The app also has a challenge mode that works in the opposite direction. Students are provided pre-written sentences and are tasked with building the grammatical structures that support them. Having gone through the creative process of building their own sentences, these challenges are quickly mastered by the students who reconstruct the process in their minds and then realize the necessary sequence in the app. Although this app is only recently available, it has already received exceptionally positive reviews from multiple educational technology websites. In addition, I witnessed firsthand a group of twenty fifth-graders proceed from the first level to the last in a one hour window, having never seen or touched the app beforehand. And, they had a boatload of fun in the process.</p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/img-0356.png",
+          "alt": "IMG_0356.PNG"
+        },
+        {
+          "image": "images/img-0357.png",
+          "alt": "IMG_0357.PNG"
+        },
+        {
+          "image": "images/img-0355.png",
+          "alt": "IMG_0355.PNG"
+        },
+        {
+          "image": "images/img-0359.png",
+          "alt": "IMG_0359.PNG"
+        },
+        {
+          "image": "images/img-0369.png",
+          "alt": "IMG_0369.PNG"
+        },
+        {
+          "image": "images/img-0366.png",
+          "alt": "IMG_0366.PNG"
+        },
+        {
+          "image": "images/img-0370.png",
+          "alt": "IMG_0370.PNG"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Y = World\n2017\nY = World is an educational app that invites students to discover the visual world of math. With Y = World, students learn in two ways. First, they learn by constructing equations, piece by piece. As they do so, and with each successive element, they see the graph changing based on their actions. Second, they learn by playing with the numbers in their equations. By sliding the Constant Slider for slope left and right and seeing the graph change in real-time, students immediately make the connection between the number they are playing with, and the effect it is having on the line being graphed. The same process applies just as easily to other concepts like acceleration and frequency. This positive feedback loop leads students down the path of understanding, connecting what they already know intuitively and can observe visually to what they are learning symbolically.",
+      "html": "<p><strong>Y = World<br>2017</strong><br>Y = World is an educational app that invites students to discover the visual world of math. With Y = World, students learn in two ways. First, they learn by constructing equations, piece by piece. As they do so, and with each successive element, they see the graph changing based on their actions. Second, they learn by playing with the numbers in their equations. By sliding the Constant Slider for slope left and right and seeing the graph change in real-time, students immediately make the connection between the number they are playing with, and the effect it is having on the line being graphed. The same process applies just as easily to other concepts like acceleration and frequency. This positive feedback loop leads students down the path of understanding, connecting what they already know intuitively and can observe visually to what they are learning symbolically.</p>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/img-0276.jpg",
+          "alt": "IMG_0276.jpg"
+        },
+        {
+          "image": "images/img-0279.jpg",
+          "alt": "IMG_0279.jpg"
+        },
+        {
+          "image": "images/img-0290.jpg",
+          "alt": "IMG_0290.jpg"
+        },
+        {
+          "image": "images/img-0264.jpg",
+          "alt": "IMG_0264.jpg"
+        },
+        {
+          "image": "images/img-0271.jpg",
+          "alt": "IMG_0271.jpg"
+        },
+        {
+          "image": "images/img-0269.jpg",
+          "alt": "IMG_0269.jpg"
+        }
+      ]
+    }
+  ]
+}

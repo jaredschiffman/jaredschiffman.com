@@ -1,0 +1,66 @@
+{
+  "page": "inspiration",
+  "url": "https://www.jaredschiffman.com/inspiration",
+  "title": "INSPIRATION — Jared Schiffman",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "INSPIRATION",
+      "html": "<h1>INSPIRATION</h1>",
+      "links": []
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "image": "images/henson.jpg",
+          "alt": "JIM HENSON"
+        },
+        {
+          "image": "images/lewitt.jpg",
+          "alt": "SOL LEWITT"
+        },
+        {
+          "image": "images/turing.jpg",
+          "alt": "ALAN TURING"
+        },
+        {
+          "image": "images/muriel.jpg",
+          "alt": "MURIEL COOPER"
+        },
+        {
+          "image": "images/papert.jpg",
+          "alt": "SEYMOUR PAPERT"
+        },
+        {
+          "image": "images/minsky.jpg",
+          "alt": "MARVIN MINSKY"
+        },
+        {
+          "image": "images/maeda.jpg",
+          "alt": "JOHN MAEDA"
+        },
+        {
+          "image": "images/scher.jpg",
+          "alt": "PAULA SCHER"
+        },
+        {
+          "image": "images/bjarke.jpg",
+          "alt": "BJARKE INGELS"
+        },
+        {
+          "image": "images/sufjan.jpg",
+          "alt": "SUFJAN STEVENS"
+        },
+        {
+          "image": "images/beck.jpg",
+          "alt": "BECK"
+        },
+        {
+          "image": "images/bjork.jpg",
+          "alt": "BJÖRK"
+        }
+      ]
+    }
+  ]
+}

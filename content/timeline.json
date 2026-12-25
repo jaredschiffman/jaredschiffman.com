@@ -1,0 +1,1181 @@
+{
+  "project_template": {
+    "name": "",
+    "year": "",
+    "description": "",
+    "images": [],
+    "video": null
+  },
+  "sections": [
+    {
+      "name": "MIT Media Lab",
+      "description": "I first worked at the [MIT Media Lab](https://www.media.mit.edu/) as an undergraduate researcher (UROP) from 1995 to 1999, in the [Visible Language Workshop](https://mitmuseum.mit.edu/collections/subject/visible-language-workshop-292), founded by Muriel Cooper, and then in John Maeda's [Aesthetics & Computation Group](https://acg.media.mit.edu/). I stayed on in Maeda's group as a graduate student from 1999 to 2001, among designers who could program and programmers who could design, all treating computation as a creative medium. [My graduate research](https://acg.media.mit.edu/people/jarfish/) centered on making computation something people could see and touch, through visual programming languages, simulations and interactive art. It led to my master's thesis, \"Aesthetics of Computation: Unveiling the Visual Machine.\"",
+      "projects": [
+        {
+          "name": "SpaceNet",
+          "year": "1998",
+          "description": "An interactive tool for visualizing networks of information, such as human relations, related music albums or hyperlinked web pages. Users can sift through a complex network, select a node and quickly understand its relationships to other nodes. Lifting a node turns the hard-to-read, freeform network into an easy-to-read tree, with the selected node at the top.",
+          "images": [
+            "images/spacenet.png",
+            "images/medialab-spacenet-finalcap6.jpg",
+            "images/medialab-spacenet-earthcap1.jpg",
+            "images/medialab-spacenet-earthcap2.jpg",
+            "images/medialab-spacenet-earthcap3.jpg",
+            "images/medialab-spacenet-mediacapbroad.jpg",
+            "images/medialab-spacenet-mediacapbroad3.jpg",
+            "images/medialab-spacenet-mediacapbroad4.jpg"
+          ],
+          "video": "https://youtu.be/GREy3Dt7zCg"
+        },
+        {
+          "name": "Turing",
+          "year": "1999",
+          "description": "An interactive visualization of the Turing Machine, Alan Turing's theoretical model of computation, and the first in a series of projects aimed at making programming more intuitive. Building a program feels like drawing: users click to place circular states on an open canvas, then draw the transitions between them as curved, organic links. Each transition says which letter to look for on a long tape, which letter to replace it with and which way to move. When the program runs, the machine appears to dance along the tape, always centered on the current step, while replaced letters fall off the screen. Users can change its speed or pause it at any time. It became the first of the five Visual Machine Languages in the thesis.",
+          "images": [
+            "images/turing.png",
+            "images/turing002.gif",
+            "images/turing006.gif",
+            "images/turing007.gif",
+            "images/thesis-turing-menu.jpg",
+            "images/thesis-turing-transition.png",
+            "images/thesis-turing-loop-menu.jpg",
+            "images/thesis-turing-loop-running.jpg",
+            "images/thesis-turing-genius-menu.jpg",
+            "images/thesis-turing-genius-running.jpg"
+          ],
+          "video": "https://youtu.be/YJa1BaBaU0Y"
+        },
+        {
+          "name": "Jaredit",
+          "year": "1999",
+          "description": "A fully functional, OpenGL-based text and code editor, built as a simple base for more experimental text-editing projects. Features included continuous text zoom, unlimited undo, connected parentheses matching, translucent stackable windows and Python scripting.",
+          "images": [
+            "images/medialab-jareditbig.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Scratch",
+          "year": "1999",
+          "description": "A study in motion, form and interaction, and an example of reactive design, in which the internal dynamics of the elements lead them from motion to rest. The participant provides the energy and direction, and the design adjusts in response until it reaches balance. The ever-present tension between person and computer creates the sense of a shared experience. It was created for the Aesthetics & Computation Group's [Organic Information](https://acg.media.mit.edu/events/adc/) exhibit at the Art Directors Club in New York City.",
+          "images": [
+            "images/scratch.png",
+            "images/medialab-scratch1.gif",
+            "images/medialab-scratch2.gif",
+            "images/medialab-scratch3.gif",
+            "images/medialab-scratch4.gif",
+            "images/medialab-scratch5.gif",
+            "images/medialab-scratch6.gif",
+            "images/medialab-scratch7.gif",
+            "images/medialab-scratch8.gif",
+            "images/medialab-scratch9.gif"
+          ],
+          "video": "https://youtu.be/XHZwAETG4LM"
+        },
+        {
+          "name": "Plate",
+          "year": "2000",
+          "description": "A visual programming environment that turns each element of a text-based language into a graphical object called a plate. Plates are dragged and dropped into the empty slots of other plates, and each slot accepts only the right type of value and can suggest what might go there. Programs can be edited while running at full speed, with changes taking effect instantly. They can also be stepped through, with the layers of code separating and folding outward in 3D to focus attention on the step being executed. Variables can be inspected at any time to reveal their value, which can also be changed. It is the second of the five Visual Machine Languages in the thesis.",
+          "images": [
+            "images/plate1.jpg",
+            "images/plate3.jpg",
+            "images/plate4.png",
+            "images/plate7.jpg",
+            "images/thesis-plate-layers.jpg",
+            "images/thesis-plate-ring.jpg",
+            "images/thesis-plate-commands.jpg",
+            "images/thesis-plate-variable.jpg",
+            "images/thesis-plate-squares.jpg"
+          ],
+          "video": "https://youtu.be/zBy1EelBtOk"
+        },
+        {
+          "name": "Pablo",
+          "year": "2000",
+          "description": "A visual programming language based on functional dataflow, in which programs are built by drawing connections between functions. Unlike traditional dataflow environments, it shows the data itself moving along those connections as a program runs, so every value, including those in between, can be seen exactly where it is used. When a function is called, it opens to full size beside its caller, then collapses back when it is finished, giving a clear picture of how the calls stack up. A running program can be paused and edited, and a change to one copy of a function appears in all the others. Everything exists in 3D space, so functions can be rotated and several stacks can unfold at once in a star-like formation. It is the third of the five Visual Machine Languages in the thesis.",
+          "images": [
+            "images/medialab-pablo-1.png",
+            "images/medialab-pablo-2.png",
+            "images/medialab-pablo-3.png",
+            "images/thesis-pablo-addition.png",
+            "images/thesis-pablo-function-call.png",
+            "images/thesis-pablo-recursion.jpg",
+            "images/thesis-pablo-twist.png",
+            "images/thesis-pablo-summation-start.jpg",
+            "images/thesis-pablo-summation-stack.jpg"
+          ],
+          "video": "https://youtu.be/9tkfZFMMPDU"
+        },
+        {
+          "name": "Nerpa",
+          "year": "2000",
+          "description": "A purely functional visual programming language, inspired by the idea that every expression in a functional program has a value. Each expression sits on the front of a two-sided plate, with its value on the back, and plates can be flipped at any time, before, during or after a program runs. Each function is laid out as a circular tree, with the plates it depends on arranged around the one at the center. As the program runs, each plate pulls its inputs in behind it and computes its value, until only the center plate is left, with the final answer on its back. The structure can then be unwound to examine every value along the way. It is the fourth of the five Visual Machine Languages in the thesis.",
+          "images": [
+            "images/thesis-nerpa-evaluation.png",
+            "images/thesis-nerpa-flip.png",
+            "images/medialab-nerpa-1.png",
+            "images/medialab-nerpa-2.png"
+          ],
+          "video": "https://youtu.be/5XPJHIS2qVQ"
+        },
+        {
+          "name": "Reverie",
+          "year": "2000",
+          "description": "A micro-computing machine designed for an art gallery, to convey the essence of computation in its most minimal form. It runs a program of thirty-two lines, stacked to form a perfect square, and each line holds a slider with thirty-two possible positions. A long beam, anchored at the corner of the square, traces an arc from the current line's slider to the line it selects next, making a visible connection between the program and its progress. Viewers can reprogram it with a single click on any line, which moves that line's slider. Because the lines wrap around from bottom to top, it runs endlessly however it is set. It is the fifth of the five Visual Machine Languages in the thesis.",
+          "images": [
+            "images/thesis-reverie-3.jpg",
+            "images/thesis-reverie-1.jpg",
+            "images/thesis-reverie-2.jpg",
+            "images/reverie.png",
+            "images/reverie1.gif",
+            "images/reverie2.gif",
+            "images/reverie3.gif"
+          ],
+          "video": "https://youtu.be/qQsMe9LTTTY"
+        },
+        {
+          "name": "Honey",
+          "year": "2000",
+          "description": "An interactive study of organic form, at a time when such forms were still new to digital media. Soft, cell-like shapes rest inside a circle, which the user can rotate along with everything in it, then watch as the shapes slowly sink back to the bottom. The piece takes its name from their slow, gentle motion, like honey settling in a jar. It was designed as a meditative experience, in contrast to the instantaneous responses of traditional user interfaces.",
+          "images": [
+            "images/honey.png",
+            "images/medialab-honey1.gif",
+            "images/medialab-honey2.gif",
+            "images/medialab-honey3.gif",
+            "images/medialab-honey4.gif",
+            "images/medialab-honey5.gif"
+          ],
+          "video": "https://youtu.be/JrTDrmBPUKg"
+        },
+        {
+          "name": "Sewn",
+          "year": "2000",
+          "description": "An interactive program based on the recursive division of two-dimensional space. Each time the user clicks on an area, it splits in two, and the entire design rebalances so that every rectangle, old and new, has the same area. Color divides too: the two new areas take on colors that shift away from the original by equal amounts in opposite directions, so the original always lies exactly midway between them. A single click can ripple across the whole composition, which grows more intricate with every division.",
+          "images": [
+            "images/medialab-sewn1.gif",
+            "images/medialab-sewn2.gif",
+            "images/medialab-sewn3.gif",
+            "images/medialab-sewn4.gif",
+            "images/medialab-sewn5.gif",
+            "images/medialab-sewn6.gif",
+            "images/medialab-sewn7.gif"
+          ],
+          "video": null
+        },
+        {
+          "name": "Thank You Card",
+          "year": "2000",
+          "description": "A triptych thank-you card created for a supporter of the Aesthetics & Computation Group at the request of John Maeda.",
+          "images": [
+            "images/medialab-card1.jpg",
+            "images/medialab-card2.jpg",
+            "images/medialab-card3.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Growgram",
+          "year": "2000",
+          "description": "A 3D sculptural sketching system for laying out the paths of a program.",
+          "images": [
+            "images/medialab-growgram2.gif",
+            "images/medialab-growgram3.gif",
+            "images/medialab-growgram4.gif",
+            "images/medialab-growgram5.gif"
+          ],
+          "video": "https://youtu.be/SkIynVmmuyQ"
+        },
+        {
+          "name": "Petri",
+          "year": "2000",
+          "description": "A simulation of a multi-layer ecosystem that lets students experiment with how species interact.",
+          "images": [
+            "images/medialab-ecologyimage1.gif",
+            "images/medialab-ecologyimage2.gif",
+            "images/medialab-ecologyimage7.gif"
+          ],
+          "video": "https://youtu.be/5hdWkV6nCwY"
+        },
+        {
+          "name": "Mobile",
+          "year": "2001",
+          "description": "An implementation of the Conditional Change Feedback model, a minimal model of computation built on three processes: making a change in a material, making that change conditional, and feeding the result back in as the next input.",
+          "images": [
+            "images/medialab-simp1.gif",
+            "images/medialab-simp2.gif",
+            "images/medialab-simp3.gif"
+          ],
+          "video": "https://acg.media.mit.edu/people/jarfish/mobile/simp2.mov"
+        },
+        {
+          "name": "Pert",
+          "year": "2001",
+          "description": "A simple programming environment for teaching computational design. Its language, modeled after C, was interpreted in real time and built entirely by hand, from text parsing on upward. It was used for a semester in John Maeda's undergraduate computational design course.",
+          "images": [
+            "images/medialab-pert002.gif",
+            "images/medialab-pert003.gif"
+          ],
+          "video": null
+        },
+        {
+          "name": "Nemulator",
+          "year": "2001",
+          "description": "A neuron-growth simulation for learning about learning, built as a project for Marvin Minsky's Society of Mind course. It was designed as an experiment to better understand how self-organizing networks form. Neurons grow toward each other by following the gradients of virtual scents emitted by other neurons, based on theories about how real neurons form and grow toward active signals in the brain. I created it with Tom White and Max Van Kleek, and made the visualizations.",
+          "images": [
+            "images/medialab-neme5.gif",
+            "images/nemulator.png",
+            "images/medialab-neme2.gif",
+            "images/medialab-neme3.gif",
+            "images/medialab-neme4.gif",
+            "images/medialab-nemelearn.gif"
+          ],
+          "video": "https://acg.media.mit.edu/people/jarfish/nemulator/neme1.mov"
+        },
+        {
+          "name": "Master's Thesis: Aesthetics of Computation: Unveiling the Visual Machine",
+          "year": "2001",
+          "description": "A new approach to visual programming languages, with the goal of making computation visible and, in turn, more accessible. While most programming tools hide the work a program does as it runs, the thesis argues that people should be able to see and interact with it. It introduces the Visual Machine Model, in which programs are built from visible machines that act on visible materials, with every change unfolding continuously so that viewers can follow it. Five working languages were designed and built to explore the model: Turing, Plate, Pablo, Nerpa and Reverie. The thesis then compares how easy each one is to understand, to build with and to read. It was supervised by John Maeda, with Harold Abelson, Mitchel Resnick and Whitman Richards as readers.",
+          "images": [
+            "images/turing002.gif",
+            "images/plate7.jpg",
+            "images/reverie1.gif",
+            "images/medialab-pablo-2.png",
+            "images/medialab-nerpa-1.png"
+          ],
+          "video": "https://vimeo.com/398424884"
+        },
+        {
+          "name": "Atmosphere, Museum of Modern Art",
+          "year": "2001",
+          "description": "An interactive visualization of a complex calendar system, created for the 2001 Workspheres exhibition at the Museum of Modern Art in New York. It offered an alternative to the files and windows of everyday computing: the shared schedules of everyone on a project appeared as a cloud of information flowing across a wide screen, showing how intense each project was and how the workload was spread over time. Visitors explored it by picking up one of three handheld devices and moving it through the air, with each device navigating the same information at a different scale. Magnetic sensors tracked the position and angle of each device. The project was a collaboration between the MIT Media Lab and Steelcase, led by John Maeda's Aesthetics & Computation Group with Joe Paradiso's Responsive Environments Group. I developed the ribbon calendar on the right side, which was modeled after the way DNA is packed in a cell: tightly coiled into a compact structure, with only short sections unwound at a time so they can be transcribed. I worked on the design and development with Casey Reas, Ben Fry, Golan Levin, Tom White and Elise Co.",
+          "images": [
+            "images/medialab-atmosphere-overview.jpg",
+            "images/medialab-atmosphere-1.jpg",
+            "images/medialab-atmosphere-2.jpg",
+            "images/medialab-atmosphere-station-1.jpg",
+            "images/medialab-atmosphere-station-2.jpg",
+            "images/medialab-atmosphere-station-3.jpg",
+            "images/medialab-atmosphere-handheld.jpg"
+          ],
+          "video": null
+        }
+      ]
+    },
+    {
+      "name": "Potion",
+      "description": "Potion Design was an interactive design and technology studio in New York that I co-founded in 2005 with [Phillip Tiongson](https://tiongson.com/), a fellow graduate of the MIT Media Lab. We set out to free computing from the confines of the personal computer and weave it into the physical environment, where tables, walls and floors could become places for shared discovery. We created installations for museums, universities, restaurants and companies, including the National World War I Museum, the Smithsonian and Bell Labs. I helped build and lead a team of about twenty. Potion was a finalist for the National Design Award in Interaction Design in both [2009](https://www.si.edu/newsdesk/releases/cooper-hewitt-national-design-museum-announces-winners-10th-annual-national-design-awards) and [2010](https://www.si.edu/newsdesk/releases/cooper-hewitt-national-design-museum-announces-winners-and-finalists-11th-annual-national-d). Its work was profiled in [The New York Times](https://www.nytimes.com/2009/06/29/fashion/29iht-design29.html) in 2009 and [Communication Arts](https://www.commarts.com/features/potion) in 2013.",
+      "projects": [
+        {
+          "name": "The Pond",
+          "year": "2005",
+          "description": "A round interactive table for places where people gather, which up to six people can use at once. With no corners, and so no head of the table, it invites people to approach and join in together. It was designed for hotels and restaurants, museums and visitor centers, and shops and malls, where it could present anything from maps, menus and event schedules to exhibit guides, educational games and product catalogs. I began development of the Pond in 2003 and debuted it at the International Contemporary Furniture Fair in 2005. Many of the interaction ideas first developed for the Pond later found their way into Potion's projects.",
+          "images": [
+            "images/potion-pond-05.jpg",
+            "images/potion-pond-01.jpg",
+            "images/potion-pond-03.jpg",
+            "images/potion-pond-brochure.jpg"
+          ],
+          "video": "https://vimeo.com/48456496"
+        },
+        {
+          "name": "War & Peace Tables, National World War I Museum",
+          "year": "2006",
+          "description": "The [National World War I Museum](https://www.theworldwar.org/) was a new museum in Kansas City, with its design led by [Ralph Appelbaum Associates](https://raai.com/project/national-wwi-museum-and-memorial/). Potion created a pair of 32-foot interactive tables for it, working with Appelbaum's team and Second Story Interactive Studios. The project grew out of the Pond: the museum's designers were intrigued by its seamless interactive surface and asked whether it could be done on a much larger scale. The museum first imagined rows of separate computers, but Potion proposed making each table a single uninterrupted surface, so that visitors could share the experience. On their own, visitors can explore archival photos, propaganda, film footage and 3D reconstructions of military technology. In group mode, up to twenty-four people take part together. At the first table, which feels like a war room, they lead their nations into war; at the second, a conference table, the same visitors sit face-to-face as diplomats, hoping to make peace. Twelve high-definition projectors cast the images onto the Corian tabletops, and visitors make their choices with LightWands, custom pens that glow orange and emit invisible infrared light for the tables to track.",
+          "images": [
+            "images/potion-lmm-issues-01.jpg",
+            "images/potion-lmm-issues-02.jpg",
+            "images/potion-wwi-raa-1.jpg",
+            "images/potion-wwi-raa-2.jpg",
+            "images/potion-lmm-issues-03.jpg",
+            "images/potion-lmm-issues-04.jpg",
+            "images/potion-lmm-issues-05.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Living Wall, University of Pennsylvania School of Veterinary Medicine",
+          "year": "2006",
+          "description": "Nine hand-sculpted screens, each with its own shape, in the lobby of the Hill Pavilion, a new building at the University of Pennsylvania's School of Veterinary Medicine. The design was inspired by Eadweard Muybridge's 19th-century studies of animal motion, many of them photographed at the school. Potion created more than forty animated scenes based on the way animals move, which present text, photos and video contributed by the school's own community. Faculty, staff and students can all post to the wall, so research abstracts appear alongside birthday wishes and photos of recent surgeries. A generative algorithm composes new scenes as it runs, so the wall is different every day and never repeats. Floor-to-ceiling windows let passersby see it from outside. Potion worked with American History Workshop and [Michael Singer Studio](https://michaelsinger.com/upenn-living-wall/) to design the wall and make it part of the school's daily life.",
+          "images": [
+            "images/potion-penn-living-01.jpg",
+            "images/potion-penn-living-02.jpg",
+            "images/potion-penn-living-03.jpg",
+            "images/potion-penn-living-04.jpg",
+            "images/potion-penn-living-05.jpg"
+          ],
+          "video": "https://vimeo.com/48456505"
+        },
+        {
+          "name": "Interactive Manuscript Kiosks, Morgan Library & Museum",
+          "year": "2006",
+          "description": "Touchscreen listening kiosks for exhibitions at the [Morgan Library & Museum](https://www.themorgan.org/) in New York. Rare manuscripts have to be shown under glass, open to a single page. The kiosks, which stood in the gallery beside the display cases, let visitors get closer to them. Touching a manuscript on screen brought up a magnifying glass that followed the visitor's finger, revealing the details of each pen stroke, while headphones played the music written on the page. Visitors could listen to a Mozart piano rondo while studying the score in the composer's own hand, or follow a scene from Wagner's Die Meistersinger with the German text and an English translation side by side. The same system was adapted for other exhibitions, including readings of Vincent van Gogh's letters to Émile Bernard, Jean de Brunhoff's hand-drawn draft of the first Babar book, which visitors could page through and magnify, and hymns and readings from the Hours of Catherine of Cleves, a medieval prayer book.",
+          "images": [
+            "images/potion-mor-music-01.jpg",
+            "images/potion-mor-music-03.jpg",
+            "images/potion-mor-music-04.jpg",
+            "images/potion-mor-music-06.jpg",
+            "images/potion-mor-music-07.jpg",
+            "images/potion-mor-music-08.jpg",
+            "images/potion-mor-music-11.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Object Label Finder, Metropolitan Museum of Art",
+          "year": "2007",
+          "description": "A digital system that replaced the printed labels in the Metropolitan Museum of Art's Greek and Roman Study Gallery, which reopened in 2007 as part of the museum's [new Greek and Roman galleries](https://www.metmuseum.org/press/exhibitions/2007/metropolitan-museum-to-unveil-spectacular-new-greek-and-roman-galleries). The gallery displays more than 3,500 objects, from large vases to a single glass bead, and because scholars often remove pieces for study, printed labels were almost impossible to keep up to date. On six wall-mounted touchscreens, visitors find an object by browsing a model of its display case, which matches the real one down to the number and arrangement of its shelves. Curators make changes directly in the museum's own database, and the gallery updates itself with the latest scholarship. Potion also wrote custom algorithms to typeset the museum's intricate labels, which are usually assembled by hand. It was the Met's first permanent interactive display integrated with an exhibition.",
+          "images": [
+            "images/potion-met-finder-01.jpg",
+            "images/potion-met-finder-02.jpg",
+            "images/potion-met-finder-03.jpg",
+            "images/potion-met-finder-04.jpg",
+            "images/potion-met-finder-05.jpg"
+          ],
+          "video": "https://vimeo.com/48455679"
+        },
+        {
+          "name": "Limud Tables, Museum at Eldridge Street",
+          "year": "2007",
+          "description": "Two interactive storytelling tables for the [Museum at Eldridge Street](https://www.eldridgestreet.org/), housed in a restored 1887 synagogue on New York's Lower East Side. The Lower East Side Table is a window onto the surrounding neighborhood, helping visitors see today's Chinatown as the Jewish enclave it once was. On an accurate map of the historical streets, 3D models show important sites as they looked when the synagogue was built, and visitors can stop at each one to read stories of Jewish immigrant life. The Synagogue Table explains the building's form and function, its long history and its recent restoration. Six in-depth activities include one in which children restore the synagogue's rose window. Each table is paired with a wall-mounted screen, so docents can share images with a group while visitors explore on their own. The hardwood tables match the historic interior, and are turned off when the congregation, which still worships there, meets. The project won a Gold Muse Award from the American Association of Museums in 2008, and an award in that year's Communication Arts Interactive Annual.",
+          "images": [
+            "images/potion-esp-limud-01.jpg",
+            "images/potion-esp-limud-02.jpg",
+            "images/potion-esp-limud-03.jpg",
+            "images/potion-esp-limud-04.jpg",
+            "images/potion-esp-limud-05.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "PROJECT Trade Show Maps",
+          "year": "2007",
+          "description": "Printed floor maps and a large touchscreen directory for the PROJECT trade show in New York and Las Vegas. Visitors use the touchscreen to find exhibitors, sponsors and services on the show floor.",
+          "images": [
+            "images/potion-prj-01.jpg",
+            "images/potion-prj-03.jpg",
+            "images/potion-prj-02.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Adour Wine Bar & Private Tasting Table, St. Regis New York",
+          "year": "2008",
+          "description": "An interactive wine bar and private tasting table for [Adour](https://architizer.com/projects/adour-alain-ducasse-at-the-st-regis/), Alain Ducasse's wine-focused restaurant at the St. Regis Hotel in New York, which opened in January 2008. Potion created both with the [Rockwell Group](https://www.rockwellgroup.com/) and [Eddie Opara](https://www.pentagram.com/about/eddie-opara)'s studio, The Map Office. Guests browsed the restaurant's eight hundred wines by touching the glowing goatskin surface of a four-seat bronze bar. Sparkles followed their fingertips, and each wine appeared as a rosette that opened into petals of information, which guests could pass to one another along the bar. At the private tasting table, set for three to twelve guests, every plate and glass was softly lit from above, and the sommelier could send rosettes from the head of the table to land in front of each guest. The projectors and hand-tracking system were hidden in the ceiling. The aim was not to replace the sommelier, but to enrich the conversation between sommelier and guest. Adour closed in November 2012.",
+          "images": [
+            "images/potion-str01-01.jpg",
+            "images/potion-str01-02.jpg",
+            "images/potion-str01-03.jpg",
+            "images/potion-str01-04.jpg",
+            "images/potion-str01-06.jpg",
+            "images/potion-str01-07.jpg",
+            "images/potion-str01-08.jpg",
+            "images/potion-str01-09.jpg"
+          ],
+          "video": "https://vimeo.com/48456503"
+        },
+        {
+          "name": "Campus Displays, Rhode Island School of Design",
+          "year": "2008",
+          "description": "Digital community message boards for the Rhode Island School of Design, created at the request of its president, John Maeda, who wanted a visually compelling answer to the usual airport-style information screen. Seven large screens were installed around the campus in 2008, in hallways, entryways, galleries and cafeterias, and the display could also run as a desktop screensaver. Students and faculty submitted artwork and messages through the school's website, sending in more than a hundred pieces of artwork within the first few days. About every thirty minutes, a custom algorithm composed a fresh collage of artwork, messages and upcoming events, placing the items one by one. The view then moved around the board, giving each piece its moment in the sun, but always in the context of its neighbors. Those chance juxtapositions were the essence of the project. The displays also served as an archive of the community's evolving conversation.",
+          "images": [
+            "images/potion-risd-01.jpg",
+            "images/potion-risd-02.jpg",
+            "images/potion-risd-02-old.jpg",
+            "images/potion-risd-03.jpg",
+            "images/potion-risd-03-old.jpg",
+            "images/potion-risd-04.jpg",
+            "images/potion-risd-05.jpg",
+            "images/potion-risd-05-old.jpg"
+          ],
+          "video": "https://vimeo.com/48456499"
+        },
+        {
+          "name": "Think Global, National Building Museum",
+          "year": "2008",
+          "description": "An interactive wall that opened Green Community, an exhibition on sustainable towns and cities at the National Building Museum in Washington, DC, from October 2008 to October 2009. A large projected globe turned slowly before visitors, with eight icons along the bottom of the display, each representing a layer of human impact on the planet: nations, population, agriculture, forestry, shipping paths, undersea cables, energy use and oil pipelines. Touching an icon laid that system over the globe, with a short text about it. Two layers could be viewed at once, so visitors could compare them and see how the systems that cross the planet are connected. When energy use was selected, the globe darkened to show its lights. Think Global was one of three interactives Potion created for the exhibition, along with the Transportation Hallway and Act Local. Together they won a Gold Muse Award from the American Association of Museums in 2009.",
+          "images": [
+            "images/potion-nbm-entry-01.jpg",
+            "images/potion-nbm-entry-02.jpg",
+            "images/potion-nbm-entry-03.jpg",
+            "images/potion-nbm-entry-04.jpg",
+            "images/potion-nbm-entry-05.jpg",
+            "images/potion-nbm-entry-06.jpg"
+          ],
+          "video": "https://vimeo.com/48455792"
+        },
+        {
+          "name": "Transportation Hallway, National Building Museum",
+          "year": "2008",
+          "description": "An interactive floor projection leading to the National Building Museum's Green Community exhibition, designed to make visitors think about how they get around. A roadway with three lanes ran the length of the hallway, and visitors chose one by stepping into it: bicycle, car or bus. The projected vehicle then moved with them, so that they seemed to ride it down the hall. Along the way, they passed road-style symbols for things like fuel, cost and carbon dioxide, and messages about the impact of their choice, such as \"Try biking for shorter trips\" or a suggestion that drivers carpool. At the far end, they arrived at the exhibition itself. Many younger visitors went back to try all three lanes before moving on. It was one of three interactives Potion created for the exhibition, along with Think Global and Act Local, which together won a Gold Muse Award from the American Association of Museums in 2009.",
+          "images": [
+            "images/potion-nbm-hallway-01.jpg",
+            "images/potion-nbm-hallway-02.jpg",
+            "images/potion-nbm-hallway-03.jpg",
+            "images/potion-nbm-hallway-04.jpg",
+            "images/potion-nbm-hallway-05.jpg",
+            "images/potion-nbm-hallway-06.jpg"
+          ],
+          "video": "https://vimeo.com/48455798"
+        },
+        {
+          "name": "Act Local, National Building Museum",
+          "year": "2008",
+          "description": "The closing interactive of the National Building Museum's Green Community exhibition, where visitors gave a fictional town called Greenville a green makeover. The town, drawn in 3D and projected on a large touch-sensitive wall, began in shades of gray, with a coal power plant, an overflowing landfill and an abandoned industrial zone. Touching a site brought up a sign describing the problem and offering a choice of solutions. The power plant could give way to a wind farm, the landfill could become a waste-to-energy facility, and the old passenger rail station could be revived for light rail. Smaller steps, such as planting trees along the sidewalks, sharing bicycles or sharing crops from a local farm, counted too. With each decision the town changed before the visitors' eyes, gradually turning from gray to green. After the planet-wide view of Think Global, it brought the subject down to choices a community could make for itself.",
+          "images": [
+            "images/potion-nbm-exit-01.jpg",
+            "images/potion-nbm-exit-02.jpg",
+            "images/potion-nbm-exit-03.jpg",
+            "images/potion-nbm-exit-04.jpg",
+            "images/potion-nbm-exit-05.jpg"
+          ],
+          "video": "https://vimeo.com/48455796"
+        },
+        {
+          "name": "Star-Spangled Banner Table, National Museum of American History",
+          "year": "2008",
+          "description": "An interactive table that lets visitors to the Smithsonian's [National Museum of American History](https://americanhistory.si.edu/) \"touch\" the flag that inspired the national anthem. Potion created it with [C&G Partners](https://www.cgpartnersllc.com/projects/national-museum-of-american-history-interactive-multimedia-exhibit/), who designed the exhibition, for the museum's reopening in November 2008. The original flag, which flew over Fort McHenry during the British bombardment, is so fragile that it is kept behind glass in a dim, temperature-controlled chamber. On the table beside it, a section of the flag glides by at actual size, in such high resolution that visitors can see tiny stitches and tattered edges that are barely visible on the original. The Corian surface is fifteen feet wide and gently tilted, with two projectors to display the flag and infrared cameras to follow visitors' hands. More than a hundred spots on the flag are marked with translucent black circles, and touching one brings up photos and a short history of that place, including the damage and repairs the flag has gathered over time. The table is long enough for many visitors to explore at once.",
+          "images": [
+            "images/potion-ssb-01.jpg",
+            "images/potion-ssb-02.jpg",
+            "images/potion-ssb-03.jpg",
+            "images/potion-ssb-04.jpg",
+            "images/potion-ssb-05.jpg",
+            "images/projectimage515.jpg",
+            "images/projectimage5-228.jpg",
+            "images/projectimage612.jpg",
+            "images/projectimage223.jpg",
+            "images/projectimage124.jpg"
+          ],
+          "video": "https://vimeo.com/48456498"
+        },
+        {
+          "name": "HP Lobby Displays",
+          "year": "2008",
+          "description": "Six large interactive displays for the lobby of HP's Executive Briefing Center in Cupertino, California. Each was projected onto a freestanding sheet of clear glass, eight feet wide, so that images and words seemed to float in the open space of the lobby and cast their colors across its polished floor. The displays greeted visitors as they came in and responded to them as they walked by. Between them they presented HP news, customer stories and new technology through video, images and text, set against fields of vivid color. All of the content was refreshed daily from a content management and scheduling system that Potion designed for the project.",
+          "images": [
+            "images/potion-hp-image-05.jpg",
+            "images/potion-hp-image-02.jpg",
+            "images/potion-hp-image-03.jpg",
+            "images/potion-hp-image-04.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Clo Wine Bar",
+          "year": "2008",
+          "description": "An interactive bar at the center of Clo, a self-serve wine bar on the fourth floor of New York's Time Warner Center. Founder Andrew Bradbury believed that wine should be accessible to everyone, and Potion worked with the design studio [2x4](https://2x4.org/work/clo/) to turn that idea into the glowing centerpiece of the room. An array of one hundred wines was projected along a twenty-four foot Corian bar, which served as both menu and guide. With the flick of a wrist, guests scrolled through the bottles and brought one to life to read about its origins, grape, price and tasting notes, from sweetness to earthiness. A map then showed them where in the room to find it. Guests poured their own wine from Enomatic machines around the perimeter, paying with a special card. With ten stations along the bar, they could browse alone or share their discoveries with others. Wine Spectator's Owen Dugan compared it to \"an iPhone crossed with an automat.\" The project won a Silver Cube from the Art Directors Club in 2009.",
+          "images": [
+            "images/potion-clo-03.jpg",
+            "images/potion-clo-01.jpg",
+            "images/potion-clo-04.jpg",
+            "images/potion-clo-03x.jpg",
+            "images/potion-clo-04x.jpg",
+            "images/potion-clo-05.jpg",
+            "images/potion-clo-05x.jpg"
+          ],
+          "video": "https://vimeo.com/48455277"
+        },
+        {
+          "name": "Eyewitness Table, United States Holocaust Memorial Museum",
+          "year": "2009",
+          "description": "The centerpiece of From Memory to Action, an exhibition at the [United States Holocaust Memorial Museum](https://www.ushmm.org/) in Washington, DC, about the genocides in Rwanda, Bosnia and Darfur. The table brought visitors face to face with the people who lived through them. On fifteen screens overhead, survivors, rescuers, journalists, aid workers, activists and perpetrators gave their testimony. Below, their words were projected across a large wooden table, where fragments of speech surfaced from the dark beside portraits of the speakers. Touching one opened the full story, along with photographs. Many people could gather around the table at once, which made reading the accounts a shared experience. Visitors could also save a story to a card they carried, then return to it online at home. Potion created the table as part of a team with [C&G Partners](https://www.cgpartnersllc.com/projects/holocaust-museum-from-memory-to-action/), who designed the gallery and graphics, and Small Design Firm, who created a wall for visitors' written pledges. It was selected for the [Communication Arts Interactive Annual](https://www.ushmm.org/confront-genocide/genocide-prevention-blog/winning-spot-for-our-eyewitness-interactive-table) in 2010.",
+          "images": [
+            "images/potion-ush-01.jpg",
+            "images/potion-ush-02.jpg",
+            "images/potion-ush-03.jpg",
+            "images/potion-ush-04.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Kaleidoscopic Retail Displays, Tiffany & Co.",
+          "year": "2009",
+          "description": "Wall-size displays that turned Tiffany & Co.'s jewelry into moving art, created with the design studio [2x4](https://2x4.org/) for a new line of smaller, more informal Tiffany boutiques. The first opened in Glendale, California. Beginning with photographs of actual pieces, Potion's software algorithmically spliced and arranged the jewels into kaleidoscopic, flower-like forms, which gathered into an endless variety of configurations. The images highlighted the details of Tiffany's designs while bringing a playful, mesmerizing quality to the store. Potion also created a content management system that let staff choose which products appeared, so that the displays could change with the seasons, new arrivals and special events.",
+          "images": [
+            "images/potion-tif-01.jpg",
+            "images/potion-tif-02.jpg",
+            "images/potion-tif-03.jpg",
+            "images/potion-tif-04.jpg"
+          ],
+          "video": "https://vimeo.com/48467603"
+        },
+        {
+          "name": "What's in Your Blood, Museum of Science and Industry",
+          "year": "2009",
+          "description": "An interactive table for YOU! The Experience, a 15,000-square-foot exhibition about the human body, mind and spirit at the [Museum of Science and Industry](https://www.msichicago.org/) in Chicago. Designed with [Thinc Design](https://www.thincdesign.com/project/you-the-experience), it shows a realistic stream of blood rushing through an open vessel, pumping in sync with the thirteen-foot Giant Heart at the center of the exhibition. The table introduces the idea that blood is not a uniform liquid, but a mix of many elements that each do a different job. Visitors drag cells and molecules under magnifying glasses built into the design to see them up close and learn what they do. They can also watch how the vessel responds to exercise, infection and heart disease. Stretching an arm across the table to block the flow triggers a simulated heart attack, a surprise that became one of its most popular features. The oval shape and low height let families gather around it together.",
+          "images": [
+            "images/potion-msi-hl1-bloodvessel-01.jpg",
+            "images/potion-msi-hl1-bloodvessel-02.jpg",
+            "images/potion-msi-hl1-bloodvessel-03.jpg",
+            "images/potion-msi-hl1-bloodvessel-04.jpg",
+            "images/potion-msi-hl1-bloodvessel-05.jpg",
+            "images/potion-msi-hl1-bloodvessel-104.jpg",
+            "images/potion-msi-hl1-bloodvessel-105.jpg",
+            "images/potion-msi-hl1-bloodvessel-106.jpg",
+            "images/potion-msi-hl1-bloodvessel-109.jpg",
+            "images/potion-msi-hl1-bloodvessel-110.jpg"
+          ],
+          "video": "https://vimeo.com/48455683"
+        },
+        {
+          "name": "The Chemistry Between Us, Museum of Science and Industry",
+          "year": "2009",
+          "description": "An interactive table for YOU! The Experience, at the [Museum of Science and Industry](https://www.msichicago.org/) in Chicago, about the hormones behind feelings of love. Three hearts glow on a projected wooden surface, each filled with a different hormone: testosterone, which creates attraction; dopamine, which brings pleasure; and oxytocin, which creates attachment. When a visitor reaches in, one of the hearts approaches their hand and acts out its emotion through dance and speech bubbles, with lines like \"I knew you'd come back to me!\" Visitors can learn the steps of a dance with each heart, discovering the link between chemistry and emotion as they go. The tone is light enough for children, while hinting at experiences that younger visitors will meet later in life. The table is a companion to What's in Your Blood, which stands nearby beside the Giant Heart.",
+          "images": [
+            "images/potion-msi-hl2-bloodvessel-01.jpg",
+            "images/potion-msi-hl2-bloodvessel-02.jpg",
+            "images/potion-msi-hl2-bloodvessel-03.jpg",
+            "images/potion-msi-hl2-bloodvessel-04.jpg",
+            "images/potion-msi-hl2-bloodvessel-05.jpg",
+            "images/potion-msi-hl2-bloodvessel-06.jpg",
+            "images/potion-msi-hl2-bloodvessel-07.jpg"
+          ],
+          "video": "https://vimeo.com/48455684"
+        },
+        {
+          "name": "100 Things to Do, Museum of Science and Industry",
+          "year": "2009",
+          "description": "An interactive wall for YOU! The Experience, at the [Museum of Science and Industry](https://www.msichicago.org/) in Chicago, that challenges visitors to set goals for their lives. Three virtual blackboards fill continuously with goals, chalked up by unseen hands. To bring the writing to life, Potion developed a custom handwriting capture tool that recorded real people's handwriting stroke by stroke, so that each goal could be animated as if it were being written on the spot. Several different handwriting styles were captured for the project. The goals range from learning to ride a bike to climbing Mount Everest or becoming President. Parents and children can read them together, drag the ones they aspire to onto a giant notepad, and pass goals to one another from board to board. Visitors can also enter their age, and some goals are marked as favorites among people of a particular age. When they finish, they can save the list through the museum's SciPass system, then return to it online and check off each goal as they achieve it.",
+          "images": [
+            "images/potion-msi-100things-00.jpg",
+            "images/potion-msi-100things-01.jpg",
+            "images/potion-msi-100things-02.jpg",
+            "images/potion-msi-100things-03.jpg",
+            "images/potion-msi-100things-04.jpg",
+            "images/potion-msi-100things-05.jpg"
+          ],
+          "video": "https://vimeo.com/48455680"
+        },
+        {
+          "name": "Potion Patterns",
+          "year": "2009",
+          "description": "A series of reactive wall patterns, developed as an internal project to explore a new kind of dynamic wall surface for hotels, restaurants and other spaces. Each pattern draws on traditional wallpaper, then uses computer vision and custom graphics to bring it to life as people walk past. In one, rows of fleurs-de-lis turn and scatter; in another, a flock of birds takes flight. Others begin as a simple grid of dots, which link up into lattices, arcs and webs in response to a passerby.",
+          "images": [
+            "images/potion-popattern-2390.jpg",
+            "images/potion-popattern-2397.jpg",
+            "images/potion-popattern-2404.jpg",
+            "images/potion-popattern-2412.jpg",
+            "images/potion-popattern-2422.jpg",
+            "images/potion-popattern-2424.jpg",
+            "images/potion-popattern-2426.jpg"
+          ],
+          "video": "https://vimeo.com/48468354"
+        },
+        {
+          "name": "Voices of Liberty, Museum of Jewish Heritage",
+          "year": "2009",
+          "description": "An immersive audio experience at the [Museum of Jewish Heritage](https://mjhnyc.org/) in New York, in a gallery overlooking the Statue of Liberty. Through headphones and a handheld device, visitors listen to Holocaust survivors, Soviet refuseniks and immigrants from many other countries recall their arrival in America. The gallery is arranged as nine listening areas with no walls between them, each devoted to a theme such as exile, dreams of America or adjusting to a new culture. As visitors move, the audio blends from one theme into the next, so that a voice is never cut off. Devices within each area are synchronized, allowing people to hear the same story at the same moment and share their reactions. The exhibit used a novel and sophisticated method of tracking visitors' positions in the room, with thin RFID antennas installed by hand into every headset. The project was created with [C&G Partners](https://www.cgpartnersllc.com/projects/museum-of-jewish-heritage-voices-of-liberty-exhibit/), who designed the exhibition, and received a Silver MUSE Award from the American Association of Museums.",
+          "images": [
+            "images/potion-mjh-vol-10.jpg",
+            "images/potion-mjh-vol-05-large.jpg",
+            "images/potion-mjh-vol-06-large.jpg",
+            "images/potion-mjh-vol-11.jpg",
+            "images/potion-mjh-vol-12.jpg",
+            "images/potion-mjh-vol-01.jpg",
+            "images/potion-mjh-vol-07.jpg",
+            "images/potion-mjh-vol-03.jpg",
+            "images/potion-mjh-vol-04.jpg",
+            "images/potion-mjh-vol-08.jpg",
+            "images/potion-mjh-vol-09.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Garden of Stones Timekeeper, Museum of Jewish Heritage",
+          "year": "2009",
+          "description": "An interactive time machine for Garden of Stones, Andy Goldsworthy's living memorial at the [Museum of Jewish Heritage](https://mjhnyc.org/) in New York. The garden is made of eighteen granite boulders, each with a small oak tree growing from its hollowed center. They were planted in 2003 by the artist, Holocaust survivors and their families, and change slowly over the years as the trees grow. A fixed, high-resolution camera has recorded the garden every day since July 2009. On a movable screen by a window overlooking it, visitors turn a dial to travel back through the hours, days and seasons, watching the light shift, the leaves fall and snow cover the stones. Turning the dial all the way back reveals how the garden was made. Anyone who stands still in the garden long enough appears in the recording, and becomes part of its history. Timekeeper was a collaboration with [C&G Partners](https://www.cgpartnersllc.com/projects/museum-of-jewish-heritage-timekeeper/), and Goldsworthy himself [came to see it](https://www.cgpartnersllc.com/fresh/post/timekeeper-gets-a-visitor/) in 2011.",
+          "images": [
+            "images/potion-mjh-timekeeper-01.jpg",
+            "images/potion-mjh-goldssworthy-capture-08.jpg",
+            "images/potion-mjh-goldssworthy-capture-01.jpg",
+            "images/potion-mjh-goldssworthy-capture-02.jpg",
+            "images/potion-mjh-goldssworthy-capture-04.jpg",
+            "images/potion-mjh-goldssworthy-capture-05.jpg",
+            "images/potion-mjh-goldssworthy-capture-06.jpg",
+            "images/potion-mjh-goldssworthy-capture-07.jpg",
+            "images/potion-mjh-goldssworthy-capture-10.jpg",
+            "images/potion-mjh-garden-of-stones.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "National Design Award Finalist, Interaction Design",
+          "type": "award",
+          "year": "2009-2010",
+          "description": "Potion was named a finalist in Interaction Design for the National Design Awards two years in a row, in [2009](https://www.si.edu/newsdesk/releases/cooper-hewitt-national-design-museum-announces-winners-10th-annual-national-design-awards) and [2010](https://www.si.edu/newsdesk/releases/cooper-hewitt-national-design-museum-announces-winners-and-finalists-11th-annual-national-d). The awards are a program of Cooper Hewitt, the Smithsonian's national design museum, and were first launched at the White House in 2000 to promote excellence and innovation in design. Interaction Design was added as a category in 2009, to celebrate exceptional work using digital technology, which placed Potion among its very first finalists. Nominations came from a committee of more than 2,500 designers, educators, journalists, cultural figures and business leaders across the country, and a jury judged each nominee's body of work on its excellence, innovation and public impact. Both years, the museum commended Potion for its \"large-scale, social interactive experiences.\" Finalists were invited to celebrate at the White House at a luncheon attended by Michelle Obama.",
+          "images": [
+            "images/potion-nda-2009-01.jpg",
+            "images/potion-nda-2009-02.jpg",
+            "images/potion-nda-2009-03.jpg",
+            "images/potion-nda-2009-04.jpg",
+            "images/potion-nda-2009-05.jpg",
+            "images/potion-nda-2010-01.jpg",
+            "images/potion-nda-2010-02.jpg",
+            "images/potion-nda-white-house-obama.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Memory Pool, Los Angeles Museum of the Holocaust",
+          "year": "2010",
+          "description": "An interactive table at the center of the first gallery in the [Los Angeles Museum of the Holocaust](https://www.holocaustmuseumla.org/). It tells the stories of Jews and other minorities as they lived before the Holocaust: playing sports, going to school, celebrating weddings and spending time with friends. Hundreds of photographs float on its dark surface as if in a pool of water, occasionally sinking back to the bottom. When a visitor pulls one toward the edge of the table, its story is slowly revealed, with a name, a place and a testimony from the person pictured, or from a relative or friend. From there, visitors can explore photographs of the same family or country. Floating images that are not selected by a visitor eventually fade into darkness, foreshadowing the rooms that follow.",
+          "images": [
+            "images/potion-lam-pool-1010934.jpg",
+            "images/potion-lam-pool-1010921.jpg",
+            "images/potion-lam-pool-1020002.jpg",
+            "images/potion-lam-pool-1020012.jpg",
+            "images/potion-lam-pool-1010826.jpg",
+            "images/potion-lam-pool-1010966.jpg",
+            "images/potion-lam-pool-1020032.jpg",
+            "images/potion-lam-pool-1020035.jpg",
+            "images/potion-lam-wtw-05.jpg",
+            "images/potion-lam-wtw-06.jpg",
+            "images/potion-lam-wtw-07.jpg",
+            "images/projectimage33.jpg",
+            "images/projectimage5-222.jpg",
+            "images/projectimage15.jpg"
+          ],
+          "video": "https://vimeo.com/48455284"
+        },
+        {
+          "name": "Lifelines Proposal, Museum of Jewish Heritage",
+          "year": "2010",
+          "description": "A proposal for the Museum of Jewish Heritage in New York. Lifelines is an interactive visualization of the major life events of thousands of individuals within a community, stretching across two hundred years. Its touch-based interface lets visitors move quickly from the whole community to a single life without losing the visual context.",
+          "images": [
+            "images/potion-lifelines-01.jpg",
+            "images/potion-lifelines-02.jpg",
+            "images/potion-lifelines-03.jpg",
+            "images/potion-lifelines-04.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Global Whiteboard, Bell Labs",
+          "year": "2010",
+          "description": "A 40-foot interactive, pen-based mural for the renovated lobby of [Bell Labs](https://www.nokia.com/bell-labs/) in Murray Hill, New Jersey. For generations, Bell Labs researchers worked out their ideas at blackboards and whiteboards, on the way to inventions such as the transistor and the laser. Potion imagined all of those boards gathered in one place, as a single whiteboard that could remember every idea ever written on it. The mural holds nearly every article published by Bell Labs since 1897, with more than 80,000 publications and 25,000 patents, along with photographs, diagrams and videos. Employees and visitors explore it as they would a real whiteboard. They draw a bubble to start a new idea, drag bubbles to arrange them, and cross them out to make them pop. Each one spawns a cloud of related work by concept, author and date, revealing connections between past discoveries and current research. In the background, faint graphs and drawings appear as if sketched by invisible hands, all traced from the notes of real Bell Labs researchers. The project won a [Core77 Design Award](https://www.core77.com/posts/20205/core77-design-award-2011-bell-labs-global-whiteboard-winner-for-interactivewebmobile-20205) in 2011 and was later expanded to a second location.",
+          "images": [
+            "images/potion-whiteboard-lead.jpg",
+            "images/projectimage6.jpg",
+            "images/potion-whiteboard-1.jpg",
+            "images/potion-whiteboard-2.jpg",
+            "images/projectimage5.jpg",
+            "images/projectimage5-22.jpg",
+            "images/projectimage23.jpg"
+          ],
+          "video": "https://vimeo.com/48453170"
+        },
+        {
+          "name": "NOVIY Restaurant, Moscow",
+          "year": "2010",
+          "description": "A set of reactive and interactive installations for an entirely digital restaurant in Moscow, created with the architect [Alexander Brodsky](https://en.wikipedia.org/wiki/Alexander_Brodsky). Inspired by Brodsky's raw concrete interior, Potion imagined a contest between Mother Nature and the abandoned industrial structures of post-Soviet Russia, played out across twenty concrete tables and a forty-foot bar. Guests enter along a reactive walkway, pass a mural of endlessly peeling posters, and sit down at a pristine concrete surface. Over the evening, cracks form, flowers push through, and autumn leaves blow across the table. Guests can view the menu, play a group game, or paint with their fingers. Most popular of all was the messaging, which let them compose notes with graphics clipped from vintage magazines and send them to anyone else in the restaurant. The projectors and sensors are hidden in glowing red lampshades above the tables, so that nothing feels like eating on a screen. The project was selected for the [Communication Arts Interactive Annual](https://www.commarts.com/project/22837/noviy-tables).",
+          "images": [
+            "images/noviy.jpg",
+            "images/noviy2.jpg",
+            "images/potion-noviy-ca-01.jpg",
+            "images/potion-noviy-ca-02.jpg",
+            "images/potion-noviy-ca-03.jpg",
+            "images/potion-noviy-ca-04.jpg",
+            "images/potion-noviy-ca-05.jpg",
+            "images/potion-noviy-ca-06.jpg",
+            "images/potion-noviy-ca-08.jpg",
+            "images/projectimage6-26.jpg",
+            "images/projectimage5-221.jpg",
+            "images/projectimage43.jpg"
+          ],
+          "video": "https://vimeo.com/48453169"
+        },
+        {
+          "name": "Time Table, Brooklyn Navy Yard",
+          "year": "2011",
+          "description": "A round interactive map table for the [Brooklyn Navy Yard](https://www.brooklynnavyyard.org/) Center at BLDG 92, a museum in the restored 1857 residence of the yard's Marine Commandant. It opened on Veterans Day in 2011, and was the first to tell the yard's full story, from its founding in 1801 as one of the nation's first federal shipyards to its life today as a home for hundreds of businesses. The table shows a map of Wallabout Bay that slowly changes over the centuries, as the shoreline, streets and piers take shape. A ship steams around the rim of the table to mark the passing years, while major events of the day appear along the way. Visitors gather around it and touch buildings and other landmarks to bring up photographs and stories, so that a group can explore the yard through both geography and time. The project was featured in [Communication Arts](https://www.commarts.com/project/8852/brooklyn-navy-yard).",
+          "images": [
+            "images/potion-time-table-ca-03.jpg",
+            "images/potion-time-table-ca-01.jpg",
+            "images/potion-time-table-ca-02.jpg",
+            "images/brooklyn-navy-yard.jpg"
+          ],
+          "video": "https://vimeo.com/54404490"
+        },
+        {
+          "name": "Shop Life, Tenement Museum",
+          "year": "2012",
+          "description": "A 24-foot interactive counter for the Tenement Museum on New York's Lower East Side, and the first interactive installation in the historic museum. It is the last stop on a guided tour of the storefronts at 97 Orchard Street, which housed dozens of businesses between 1863 and 1988. Up to fifteen visitors each choose an object from the shelves, such as a wallet, a cocktail shaker or a shopping guide, and place it on the counter. The counter recognizes the object and surrounds it with photographs, documents, maps and videos, while oral histories play through old-fashioned telephone receivers. Together they tell the stories of three of those businesses: the Lustgartens' kosher butcher shop of the 1890s, Max Marcus's auction house of the 1930s, and the Medas' undergarment store of the 1970s. Visitors then share what they found with the group. The technology was designed to disappear into the vintage room, so that the objects lead the experience. The project won a Gold MUSE Award from the American Alliance of Museums and a [Merit Award from SEGD](https://segd.org/projects/shop-life/) in 2013.",
+          "images": [
+            "images/potion-shop-life-segd-01.jpg",
+            "images/table-withobjects.jpg",
+            "images/potion-shop-life-segd-05.jpg",
+            "images/03-shop-life-merit-award-2013.jpg",
+            "images/potion-shop-life-segd-02.jpg",
+            "images/potion-shop-life-segd-04.jpg",
+            "images/ten-04.jpg",
+            "images/ten-02.jpg"
+          ],
+          "video": "https://vimeo.com/62648636"
+        },
+        {
+          "name": "Future Energy, Museum of Science and Industry",
+          "year": "2013",
+          "description": "A forty-minute group experience at the [Museum of Science and Industry](https://www.msichicago.org/) in Chicago, designed to help middle school students understand how energy is produced and used, and to imagine a better energy future. After exploring hands-on exhibits and watching a short film, visitors form teams and rotate through five multiuser games, each driven by real energy data. They design an energy-saving car and house, plan a neighborhood, lay out a public transit network and choose the mix of sources that powers the city. The car, transit and power games are projected onto tables and physical models, including a miniature Chicago skyline, and respond to visitors' gestures. Every choice involves trade-offs, and a 24-foot-wide scoreboard tracks how much energy each team saves before announcing the winner. The exhibit was designed with [Evidence Design](https://www.evidencedesign.com/details/future-energy-chicago/), and won a Gold MUSE Award from the American Alliance of Museums in 2014.",
+          "images": [
+            "images/potion-future-energy-ba-01.jpg",
+            "images/potion-future-energy-ba-02.jpg",
+            "images/potion-future-energy-ed-01.jpg",
+            "images/potion-future-energy-ed-02.jpg",
+            "images/potion-future-energy-ed-03.jpg",
+            "images/potion-future-energy-ed-04.jpg",
+            "images/potion-future-energy-ed-05.jpg",
+            "images/potion-future-energy-ed-06.jpg",
+            "images/potion-future-energy-ed-07.jpg",
+            "images/potion-future-energy-ba-03.jpg",
+            "images/9-c.jpg",
+            "images/5.jpg",
+            "images/4-c.jpg",
+            "images/6-1.jpg",
+            "images/2.jpg",
+            "images/futureenergy-schoolgroup-0156.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Interaction of Color App, Yale University Press",
+          "year": "2013",
+          "description": "An iPad app that brings Josef Albers's influential 1963 book on color to the digital realm, created with Yale University Press and the [Josef and Anni Albers Foundation](https://www.albersfoundation.org/) for the book's 50th anniversary. Albers taught his students at Yale to see how colors change one another by having them experiment with cut pieces of colored paper, and the app recreates that hands-on experience. Readers can lift the flaps and slide the pieces of the original plates to see how one color can look like two, then pull swatches from a color wheel to make, save and share studies of their own. The app includes the full text, over 125 color plates and more than 60 interactive studies, along with archival film of Albers in the classroom and videos of artists and designers discussing how they use color. It was featured in [Communication Arts](https://www.commarts.com/project/22915/interaction-of-color), and received the [George Wittenborn Memorial Book Award](https://news.yale.edu/interaction-color-app-wins-george-wittenborn-memorial-book-award) from the Art Libraries Society of North America in 2014.",
+          "images": [
+            "images/potion-albers-01.jpg",
+            "images/potion-albers-02.jpg",
+            "images/potion-albers-03.jpg",
+            "images/potion-albers-04.jpg",
+            "images/potion-albers-05.jpg",
+            "images/potion-albers-06.jpg"
+          ],
+          "video": "https://vimeo.com/71022662"
+        }
+      ]
+    },
+    {
+      "name": "Perch",
+      "description": "Perch is a retail technology company that I founded in New York in 2012 and led until 2019. Its interactive displays sense when shoppers touch or pick up a product, then respond with images, video and information projected or shown around it. The idea was to infuse the traditional retail experience with lively digital media that responds to interaction with the physical products, while showing brands how people engage with them. We developed the hardware, the software and the cloud platform behind it, and worked with brands including Kate Spade, Jo Malone, Kiehl's and Levi's.",
+      "projects": [
+        {
+          "name": "Fragrance Demo",
+          "year": "2012",
+          "description": "A demonstration of how a display can convey emotion as well as information. Five perfume bottles stand on a plain white table, lit from above by the projector. Touching one releases a flurry of flower petals that drift across the whole surface, related to the ingredients in that perfume. A few notes of music accompany every touch and help to communicate the spirit of the scent. There is no text to read and there are no buttons to press. The bottles are the interface.",
+          "images": [
+            "images/perch-perfume.jpg",
+            "images/perch-perfume-image.jpg"
+          ],
+          "video": "https://vimeo.com/50070831"
+        },
+        {
+          "name": "Shoe Demo",
+          "year": "2012",
+          "description": "A demonstration of Perch as an interactive lighting system as well as a display. Five high-heeled shoes stand on a projected wood surface, each in its own bright circle of light, with its name and a \"pick me up\" tag beside it. Color and contrast draw the customer's eye to each shoe. When a customer picks up a shoe, more information about it is revealed on the table.",
+          "images": [
+            "images/perch-shoes.jpg"
+          ],
+          "video": "https://vimeo.com/50070832"
+        },
+        {
+          "name": "Camera Demo",
+          "year": "2012",
+          "description": "A demonstration of how Perch combines physical products with a virtual interface. Four digital cameras stand on a table, each at the head of its own band of color and pattern. Touching a camera causes it to \"take a picture\" and brings up a simple interface for learning more about it, with an illustration of the camera, a short description and a few large buttons projected on the table. The point was to have shoppers interact with the actual products, not photographs of them. That combination of physical objects and virtual interface elements was what set Perch apart from other retail displays of the time.",
+          "images": [
+            "images/camera.jpg",
+            "images/perch-camera-photo.jpg"
+          ],
+          "video": "https://vimeo.com/49771998"
+        },
+        {
+          "name": "Fragrance Table, Kiehl's",
+          "year": "2012",
+          "description": "The first Perch display to appear in a store, created for the launch of Kiehl's Aromatic Blends at its shop in New York's Meatpacking District. Each of the four fragrances pairs two natural ingredients and is linked to a different part of the world: Provence, Morocco, Uganda and Japan. The bottles stand on a table covered by a projected world map from the 1800s, based on a postcard found in Kiehl's office, which suits the brand's handcrafted, apothecary character. When a customer picks up a bottle, a small red biplane takes off from that spot and flies across the map to the fragrance's home. There, a picture of the place appears, framed by the flowers, fruits and leaves in the scent, and customers can pull out a handwritten postcard to read more. With no screen or buttons, the bottles themselves are the interface, and having followed one journey, customers are drawn to try the others.",
+          "images": [
+            "images/kiehls-use-copy-268.jpg"
+          ],
+          "video": "https://vimeo.com/49771995"
+        },
+        {
+          "name": "Baggu Handbag Display at STORY",
+          "year": "2012",
+          "description": "The first of many projects for STORY, the concept shop on Tenth Avenue in New York, this display featured Baggu's leather bags, sold by the online shop Of A Kind. It was created after Perch was selected as one of the winners of Project Pop-Up NYC, a city Fashion Week initiative for fashion retailers and technology companies. Of A Kind was a fellow winner. Three bags sit on a projected wood surface, each in its own soft spotlight. When a customer picks one up, a collection of its possible contents, such as sunglasses, keys and lipstick, appears exactly where the bag was sitting. Three buttons, labeled Photos, Story and Details, then lead to more about the bag. The staff at STORY reported that customers responded very well to the display and that the bags were selling well.",
+          "images": [
+            "images/perch-baggu-story-photo.jpg",
+            "images/perch-baggu-story.jpg"
+          ],
+          "video": "https://vimeo.com/49801658"
+        },
+        {
+          "name": "Roomba Demo",
+          "year": "2012",
+          "description": "A demonstration of a display devoted to a single product, a robotic vacuum cleaner. With only one object on the table, the space around it is free for videos, animations and key product information. The Roomba sits on a projected floor, which moves beneath it so that the Roomba appears to be roaming around, even though it never leaves its spot. A ring of \"Learn More\" buttons surrounds it. Each button draws a line to one feature, such as the vacuum or the brushes, and explains it with a short text and an animation.",
+          "images": [
+            "images/perch-roomba.jpg"
+          ],
+          "video": "https://vimeo.com/50070830"
+        },
+        {
+          "name": "Skincare Demo",
+          "year": "2013",
+          "description": "A demonstration of an interactive display for a range of skincare products, which offers shoppers two ways in. They can pick up any of the bottles and jars lined up along the back of the table to learn more about it. Or, if they don't know where to begin, they can select one of three skin care concerns, and the table guides them to the products that are right for them by highlighting them where they stand.",
+          "images": [
+            "images/perch-skin-care-photo.jpg"
+          ],
+          "video": "https://vimeo.com/77807181"
+        },
+        {
+          "name": "Seiko Astron Display",
+          "year": "2013",
+          "description": "An interactive display showcasing Seiko's Astron GPS Solar watches at special events. Three watches stand on illuminated metal stands above a projected view of the Earth from space, a fitting backdrop for a watch that sets itself by satellite. Labels on the table invite visitors to pick up each model, including the 8X Chronograph. Picking one up brings campaign imagery together with that watch's features.",
+          "images": [
+            "images/perch-seiko.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Jewelry Display, BaubleBar",
+          "year": "2013",
+          "description": "An interactive table for the online jeweler BaubleBar's summer pop-up store on Greene Street in New York's Soho, and [the first Perch designed exclusively for jewelry](https://www.sixteen-nine.net/2013/06/10/project-shiny-baubles-interactive-perch/). Necklaces and bracelets rest on round, clear trays. When a shopper picks one up, an explosion of diamonds scatters around it, and the empty tray becomes a small round screen with three choices. \"Get Styled\" shows how to wear the piece, \"Did You Know?\" tells something about it, and \"Spotted On\" shows customers wearing it in photos drawn from Instagram. BaubleBar knew from its website that showing women how and when to wear its jewelry drove engagement and sales, and the table was a way to bring that content into a physical store. It also gathered analytics on what shoppers touched, much as a website would.",
+          "images": [
+            "images/perch-baublebar.jpg",
+            "images/perch-baublebar-customers.jpg"
+          ],
+          "video": "https://vimeo.com/73473522"
+        },
+        {
+          "name": "Tea Display, Harney & Sons",
+          "year": "2013",
+          "description": "An interactive table for tea at the Harney & Sons flagship store in New York's Soho, where it was installed for three months. It presented the company's Historic Royal Palaces Collection. Five colored tins stand on a small wooden table covered in projected parchment, with scrolling vines around each one and the words \"pick me up\" beside it. Picking up a tin reveals more about the tea inside, and a button at the center tells the story of the collection as a whole.",
+          "images": [
+            "images/perch-harney-sons.jpg"
+          ],
+          "video": "https://vimeo.com/80294884"
+        },
+        {
+          "name": "Athletic Shoe Table Demo",
+          "year": "2013",
+          "description": "A demonstration table for four athletic shoes, presented under the name Trackstar. A lifestyle video with scenes of the city plays across the entire surface, and each shoe glows in its own pool of light. Every shoe has its own digital content and its own soundtrack, and the soundtracks layer together as shoppers handle the shoes. The design also includes tech specs, an Instagram feed and live user reviews. New shoes can be swapped in without replacing the video beneath them.",
+          "images": [
+            "images/perch-athletic-shoes.jpg"
+          ],
+          "video": "https://vimeo.com/94555420"
+        },
+        {
+          "name": "Nail Polish Demo",
+          "year": "2014",
+          "description": "A demonstration of an interactive display for a line of nail polishes, titled Color Splash. Twenty-four bottles stand in rows on a white table, each with a ring of its own color projected around its base. When a shopper reaches for a bottle, its color bursts outward in a pattern of rings and dashes that fills the table. The name of the collection, the features of the polish and its price appear along one edge, and fashion photographs in the same color, gathered under a hashtag, appear along another.",
+          "images": [
+            "images/perch-nail-polish-photo.jpg"
+          ],
+          "video": "https://vimeo.com/95339321"
+        },
+        {
+          "name": "Kate Spade Destination Table",
+          "year": "2014",
+          "description": "An interactive table for Kate Spade's Fifth Avenue store in New York, part of a year-long campaign that brought a new travel destination into the store each month. The Perch unit hung from the ceiling above a table near the front door, and the products, graphics and games on it changed with each city. Capri was covered in lemons and offered a recipe for limoncello. In the whale-themed Monaco edition, picking up the shoe revealed a slot machine that mixed and matched summer outfits. In Rio, a pattern of toucans each had a story to tell, and shoppers could dig for treasures in a patch of sand. Buenos Aires was about music, with a record to spin and a clutch shaped like piano keys. A strip of Instagram photos from customers' own travels, tagged #travelcolorfully, ran along the edge. This project, which expanded to several Kate Spade locations, was detailed in [WWD](https://wwd.com/fashion-news/fashion-scoops/kate-spade-launches-perch-technology-in-stores-7658989/).",
+          "images": [
+            "images/img-4724.jpg",
+            "images/perch-kate-spade-rio.jpg",
+            "images/perch-kate-spade-monaco-4372.jpg",
+            "images/perch-kate-spade-monaco-4366.jpg",
+            "images/perch-kate-spade-monaco-4410.jpg",
+            "images/perch-kate-spade-monaco-4432.jpg",
+            "images/perch-kate-spade-capri.jpg"
+          ],
+          "video": "https://vimeo.com/90374407"
+        },
+        {
+          "name": "Droid Experience, Verizon",
+          "year": "2014",
+          "description": "An interactive table for the launch season of the Droid Turbo, Motorola's phone for Verizon, installed in a Verizon store. A single phone stands at the center of a white pedestal, surrounded by crackling green energy. Around it is a large projected dial with five sections: Camera, Battery, Charge, Speed and Design. Touching one turns it red and fills the circle with an animation about that feature, such as the speed of the phone's 2.7 GHz processor.",
+          "images": [
+            "images/2014-11-24-21-09-33-v2-final.jpg",
+            "images/perch-droid-photo.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Target Interactive Shelf at STORY",
+          "year": "2014",
+          "description": "A vertical interactive display for Home for the Holidays, a shop created by STORY and Target in New York's Chelsea. STORY, founded by Rachel Shechtman, reinvented itself around a new theme every few weeks, and for this one it became a mountain lodge with a working fireplace and antler chandeliers. It was [the first time Target had sold its products outside its own stores](https://fashionweekdaily.com/story-boutique-and-target-team-up-on-a-temporary-holiday-storefront/). The Perch hung on the wall like a cabinet, with a digital screen behind glass shelves of Target gifts, including pieces by Nate Berkus and Threshold. Each product stood in front of its own white label, set against bold black, white and gold patterns. When a shopper picked one up, the space behind it came to life with images, the story of the product and its price. At the opening event, Target CEO Brian Cornell explored the display on his own for several minutes. I spoke with him for ten minutes before realizing who he was.",
+          "images": [
+            "images/perch-target-story-photo.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Interactive Sunglasses Display, Sunglass Hut",
+          "year": "2015",
+          "description": "A tall interactive screen set among the shelves at Sunglass Hut, which brings sunglasses to life with digital content as shoppers handle them. Three glass shelves cross the front of the screen, holding a small selection of sunglasses, each with its own \"pick me up\" label. Before anyone touches them, the screen plays Sunglass Hut's current campaign, such as Shades of You or Electrify Your Summer. When a shopper picks up a pair, the section of the screen behind it changes to show the sunglasses being worn, along with close-ups of the lenses and the choices available.",
+          "images": [
+            "images/1-sunglass-photo.jpg",
+            "images/perch-sgh-image.jpg",
+            "images/64-sunglasshut.jpg",
+            "images/perch-sunglass-hut-01.jpg",
+            "images/perch-sunglass-hut-02.jpg",
+            "images/perch-sunglass-hut-03.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Vertical Shoe Display Demo",
+          "year": "2015",
+          "description": "A demonstration of a vertical Perch display for women's shoes, titled City Fashion. Six shoes stand on glass shelves in front of a tall screen, which shows changing views of New York, from the Empire State Building to the Manhattan Bridge. Picking up a shoe plays a short video in the space behind it, followed by a small panel with three tabs. Details gives the price, sizes and colors, Style It suggests a skirt, sunglasses and a bag to wear with the shoe, and Reviews shows what other customers have said.",
+          "images": [
+            "images/perch-shoe-vertical.jpg",
+            "images/perch-shoe-vertical-2.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Candy Bark Table, Dylan's Candy Bar",
+          "year": "2015",
+          "description": "An interactive table promoting a line of chocolate bark at Dylan's Candy Bar. Five boxes stand along the back of the table, each at the head of its own brightly colored band that matches its packaging. The ingredients of each flavor are scattered down the band and labeled, so that Funky Monkey shows freeze-dried bananas and peanut butter chips, and S'mores shows marshmallows, graham crackers and chocolate rice crisps. The others are NY Cheesecake, Cookie Overload and Ball Park. Shoppers can pick up a box to learn more about the flavor, or touch one of three buttons to read about the bark and how it is made in Brooklyn.",
+          "images": [
+            "images/perch-dylans-candy-bar.jpg",
+            "images/perch-dylans-01.jpg",
+            "images/perch-dylans-02.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Digital Fragrance Cabinet, Jo Malone",
+          "year": "2016",
+          "description": "An interactive cabinet that encourages shoppers to combine fragrances, which Jo Malone London calls Fragrance Combining. The bottles stand on glass shelves in front of a tall screen, where botanical illustrations by the artist Michael Angove, from red roses to blackberry brambles, climb up behind them. As shoppers handle the bottles, the illustrations bring each scent to life and suggest others that complement it. Rather than overload shoppers with information, the cabinet surprises and delights, and gives a visual language to the scents. It won a 2016 Clio for visual design in the beauty category.",
+          "images": [
+            "images/jm2.jpg",
+            "images/perch-jo-malone-01.webp",
+            "images/perch-jo-malone-02.webp",
+            "images/perch-jo-malone-03.webp",
+            "images/perch-jo-malone-04.jpg",
+            "images/perch-jo-malone-05.jpg",
+            "images/perch-jo-malone-07.jpg",
+            "images/perch-jo-malone-08.jpg",
+            "images/perch-jo-malone-10.jpg",
+            "images/perch-jo-malone-15.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Shoe Display, GO Sport Dubai",
+          "year": "2016",
+          "description": "An interactive display for GO Sport's stores in Dubai that helps shoppers explore different models of running shoes and find the right one. It stands in the middle of a wall of shoes, between the sections for training and running. A tall screen asks, \"Are you running in the right shoe?\" and invites shoppers to have their gait analyzed in the store. On a ledge below it are four running shoes. Shoppers pick them up to learn about each model on the screen.",
+          "images": [
+            "images/img-4687.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Tap & Try Display, Sephora",
+          "year": "2017",
+          "description": "An augmented reality display, made with ModiFace, that lets shoppers see how lipsticks and lashes look on them without trying samples. Shoppers pick up any lip or lash product on the display and tap it on a round scanner, which reads its RFID tag. It then appears on their own face, on a screen that works like a mirror. They can tap through other shades to compare them. Tap & Try [debuted in 2017](https://www.retaildive.com/news/sephora-opens-nyc-beauty-tip-workshop-concept-stores-debuts-tap-and-try/439533) at Sephora's two new Beauty TIP Workshop stores in Manhattan, on Fifth Avenue and 34th Street. It is part of Sephora Virtual Artist, which won a 2017 Clio in the beauty category.",
+          "images": [
+            "images/perch-sephora-02.jpg",
+            "images/perch-sephora-01.webp",
+            "images/screen-shot-2017-09-07-at-3-47-44-pm.png",
+            "images/perch-sephora-03.jpg",
+            "images/perch-sephora-04.webp"
+          ],
+          "video": null
+        },
+        {
+          "name": "Electronics Demo",
+          "year": "2017",
+          "description": "A demonstration of an interactive electronics display. Products such as a camera and headphones rest on a low white platform, each on its own round pad, in front of an ordinary television screen. Touching or picking up a product launches its digital content on the screen, such as a video for a pair of Beats headphones alongside a description of its features. The demo was built around a Perch sensor that can be added to the back of any LCD.",
+          "images": [
+            "images/electronics-jpg-2.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "'Make It Mine' Display, Kate Spade",
+          "year": "2018",
+          "description": "An interactive display for Make It Mine, a line of customizable handbags from Kate Spade New York. The screen is built into the store's shelving, among the bags themselves. When a shopper picks up a bag, the display detects which one it is and switches to a configurator for it. There, they can mix and match the straps, flaps and charms made for that bag, see the result, and buy it in the store or online. Videos and how-to's show the ways a bag can be changed. Kate Spade [reported](https://retailtechinnovationhub.com/home/2018/9/20/kate-spade-new-york-gets-creative-with-perch-interactive-tech) more than 100 customers and 800 interactions a day. It received an honorable mention in the Retail Environments category of Fast Company's 2018 Innovation by Design Awards.",
+          "images": [
+            "images/kate-spade-make-it-mine.jpg",
+            "images/perch-make-it-mine-01.jpg",
+            "images/perch-make-it-mine-03.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Interactive Watch Case",
+          "year": "2018",
+          "description": "A glass display case with interactive digital media built in, designed for watches, jewelry, electronics and other valuable items. Those products are usually kept behind glass, where shoppers can't pick them up to learn more. Here the glass itself responds to touch. In this version, three watches stand on a screen that forms the floor of the case, beneath the title Chronos and the words \"touch to explore.\" When a shopper points to a watch by touching the glass above it, the screen around it fills with its name, a detailed drawing of its face and other information.",
+          "images": [
+            "images/img-9917.jpg",
+            "images/perch-watch-case-image.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Athletics Demo",
+          "year": "2018",
+          "description": "A demonstration of an interactive shelf for athletic products, with a digital screen set among the shoes and gear. The white shelving unit holds running shoes, towels, water bottles and a yoga block, with a narrow vertical screen at its center. When a shopper picks up a shoe, the screen shows a video of it in use, along with its name, features and tabs for details and reviews.",
+          "images": [
+            "images/dsc8799.jpg"
+          ],
+          "video": null
+        },
+        {
+          "name": "Book Display, Barnes & Noble and Penguin Random House",
+          "year": "2018",
+          "description": "An interactive display for exploring books at the Barnes & Noble flagship store in New York's Union Square, created with Penguin Random House. The books stand on several shelves around a digital screen. When a reader picks one up, the screen responds with more about the book and its author. The display highlights authors and genres, and shows the videos and pictures that couldn't be in the books.",
+          "images": [
+            "images/perch-barnes-noble.jpg"
+          ],
+          "video": "https://vimeo.com/306259685"
+        },
+        {
+          "name": "Fragrance Bar, Macy's",
+          "year": "2019",
+          "description": "An interactive fragrance counter for Macy's, [planned for 34 stores](https://www.retailcustomerexperience.com/news/macys-taps-tech-for-digital-scent-bars/) across the United States, with an early one in Brooklyn. A department store usually arranges its fragrances by brand. Here they are grouped by scent family, such as floral or woodsy, so that shoppers can start with what they like. A row of bottles stands in front of a curved, mirrored frame that holds the screen, with a tester for each. Computer vision detects the moment a shopper touches a bottle or picks up a tester, and the screen responds with that fragrance's videos, notes, ratings and reviews, and suggests others that match. A code on the screen lets them buy it or learn more on their phone. The aim was to give shoppers in the store the kind of information they would find online.",
+          "images": [
+            "images/macy-s-perch-cstockton-3894.jpg",
+            "images/macy-s-perch-cstockton-3816.jpg",
+            "images/macy-s-perch-cstockton-3918.jpg",
+            "images/perch-macys-06.jpg",
+            "images/perch-macys-07.jpg",
+            "images/perch-macys-08.jpg",
+            "images/perch-macys-09.jpg"
+          ],
+          "video": "https://vimeo.com/323555110"
+        }
+      ]
+    },
+    {
+      "name": "Education",
+      "description": "I have always been interested in education, particularly in math and science, and in finding ways to communicate information visually. I find it fascinating that knowledge encoded in the neurons of one person's brain can be transferred to, and encoded in, the neurons of another's. This will never cease to amaze me.\n\nThroughout my career, I have designed and developed [tools for thought](https://mitpress.mit.edu/9780262681155/tools-for-thought/) that help students visualize and interact with complex concepts. At the MIT Media Lab, I designed software to make programming easier to learn and understand. I then spent two years teaching math and physics to ninth graders at [High Tech High](https://www.hightechhigh.org/), a project-based school in San Diego, where I also made software for my own classroom. During the years I was building Potion and Perch, I kept creating learning tools on the side, including Popplet, Grow Grammar and Y = World. Since moving to Seattle in 2018, I have focused more and more on education, designing interactive ways for students to explore math, science and, most recently, how AI works.",
+      "projects": [
+        {
+          "name": "Popplet",
+          "year": "2011",
+          "description": "[Popplet](https://www.popplet.com/) is a tool for thinking and learning visually. By capturing facts, thoughts and images, and drawing the connections between them, students learn to see relationships and generate new ideas. I conceived it as an operating system for a digital whiteboard, aimed at creative offices, but teachers quickly made it their own. [Common Sense Media](https://www.commonsensemedia.org/app-reviews/popplet) found it especially helpful for kids who have trouble with organization and visual memory.\n\nOn the website and iPad app, each idea sits in its own box, called a popple, which can hold text, a drawing or an image and can be linked to any other. Boards could be shared online, where several people could work on the same one. Students of all ages have used it to map historical events, prepare for writing, collect scientific facts and brainstorm plays, and Apple featured it in the App Store's \"Tools for Teachers.\" The website closed in the summer of 2026, after 15 years, while the iPad app remains available.",
+          "images": [
+            "images/img-school-final-use.jpg",
+            "images/img-work-final-use.jpg",
+            "images/popplet-on-laptop.webp",
+            "images/popplet-photo-02.jpg",
+            "images/popplet-photo-03.jpg",
+            "images/popplet-photo-04.jpg",
+            "images/popplet-photo-05.jpg",
+            "images/popplet-photo-06.jpg",
+            "images/jordens-uppkomst.jpg",
+            "images/screen-shot-2011-08-12-at-11-45-38-am.png",
+            "images/screenshot-2013-11-20-15-59-53.png",
+            "images/picture-94.png",
+            "images/popplet21.png"
+          ],
+          "video": "https://www.youtube.com/watch?v=DU5q7ms4LfI"
+        },
+        {
+          "name": "Grow Grammar",
+          "year": "2015",
+          "description": "I have a special place in my heart for sentence diagramming, which was a major component of my elementary school education. [Grow Grammar](https://www.eeiioo.com/growgrammar) takes a fresh approach to this way of learning about grammar: children learn by constructing and deconstructing sentences. The structure of a sentence, which is normally hidden, becomes something they can see and build. It revives an idea I first had at the Media Lab.\n\nIn create mode, children start from a single \"sentence\" node on the iPad and branch out through noun, verb and prepositional phrases to individual words, growing a tree. In challenge mode they work in the opposite direction, uncovering the structure behind a finished sentence. Four levels introduce more complex structures and vocabulary, from articles, nouns and present-tense verbs to adverbs and progressive tenses, and students move through them at their own pace. I designed it for elementary and middle school students, guided by the Common Core standards.",
+          "images": [
+            "images/img-0356.png",
+            "images/img-0357.png",
+            "images/img-0355.png",
+            "images/img-0359.png",
+            "images/img-0369.png",
+            "images/img-0366.png",
+            "images/img-0370.png"
+          ],
+          "video": "https://vimeo.com/117937043"
+        },
+        {
+          "name": "Y = World",
+          "year": "2017",
+          "description": "Every student understands concepts like slope, acceleration and frequency long before high school. They understand them intuitively, because they understand them visually. What they don't understand is how these concepts connect to the symbols of mathematics. I created [Y = World](https://yworld.app/) to make that connection, between intuitive visual thinking and the symbols that make up an equation.\n\nStudents learn in two ways: by constructing and by playing. They build equations piece by piece on the iPad and see the graph change with each new element. Then they slide the numbers and watch the effect in real time, a feedback loop that ties each number to what it does. To see math in the context of the real world, they write equations that model the shapes in a library of 256 photos of actual places and things, or in photos they take themselves. In challenge mode, they are shown a graph and have to build the equation that matches it. A whole class gets the same challenges at the same time and can race to finish them.",
+          "images": [
+            "images/img-0276.jpg",
+            "images/img-0279.jpg",
+            "images/img-0290.jpg",
+            "images/img-0264.jpg",
+            "images/img-0271.jpg",
+            "images/img-0269.jpg",
+            "images/edu-yworld-0263.jpg",
+            "images/edu-yworld-0281.jpg",
+            "images/edu-yworld-0286.jpg",
+            "images/edu-yworld-0292.jpg"
+          ],
+          "video": "https://vimeo.com/279991281"
+        },
+        {
+          "name": "Phenomena",
+          "year": "2021-2023",
+          "description": "Every child grows up learning about math and science by interacting with the world. In school, they often meet these subjects through textbooks, where it is hard to connect that lived experience to static text and images. We developed [Phenomena](https://www.phenomena.app/) to help every child feel that STEM is within their reach and fun to learn. It is based on [the philosophy](https://www.phenomena.app/philosophy) that the best way to learn is by seeing and doing. When students change the inputs to a model and see the effects, over and over, they begin to form mental models of their own, the kind that guide scientists and engineers.\n\nEach experience is a short, interactive model of one concept. Students adjust the forces on a penguin on an icy slope, or find a lost polar bear with polar coordinates. The platform [launched in September 2022](https://www.newswire.com/news/startup-phenomena-launches-a-new-destination-for-experiential-learning-21820645) with nearly 100 experiences in math, physics, chemistry, biology and music, made by a community of creators with our browser-based Creator Tool. Teachers used them to start a class, as a demonstration or to bring a textbook reading to life.",
+          "images": [
+            "images/edu-phenomena-home.png",
+            "images/edu-phenomena-kinetic-energy.png",
+            "images/edu-phenomena-inclined-planes.png",
+            "images/edu-phenomena-centripetal.png",
+            "images/edu-phenomena-linear-equations.png",
+            "images/edu-phenomena-polar.png",
+            "images/edu-phenomena-binary.png"
+          ],
+          "video": null
+        },
+        {
+          "name": "Daydot",
+          "year": "2024",
+          "description": "[Daydot](https://equator.daydot.day/) reimagines algebra as a hands-on activity. Instead of watching symbols being moved around, students interact directly with equations, see the result right away and learn from it. The interface reduces cognitive load and math anxiety by limiting the set of possible moves and letting students choose between them. It also does the elementary math for them, so they can focus on the algebra. The aim is to make algebra fun and accessible for all students. I designed and developed Daydot at [Teaching Lab Studio](https://www.teachinglabstudio.com/) as part of a two-year fellowship focused on AI and education.\n\nStudents solve linear equations one move at a time, choosing an operation and a number that Daydot applies to both sides. The steps stack up on the screen, so students can look back at how they got there. Below the symbols, the same equation appears as a visual representation, with a tile for each x and dots for the numbers, and it changes with every move. Once they have the answer, they can see the proof, which puts their value for x back into the original equation. Ten days of challenges build from equations like x + 1 = 3 to ones with x on both sides, with clues from a friendly guide named Dot.\n\nDaydot was tested in a fifth and sixth grade classroom, where students had almost no exposure to algebra. They successfully completed two months of algebra in two weeks.",
+          "images": [
+            "images/daydot-01-start.png",
+            "images/daydot-02-problem.png",
+            "images/daydot-03-both-sides.png",
+            "images/daydot-04-result.png",
+            "images/daydot-05-solved.png",
+            "images/daydot-06-proof.png",
+            "images/daydot-07-x-both-sides.png"
+          ],
+          "video": null
+        },
+        {
+          "name": "Superstructures",
+          "year": "2025",
+          "description": "In most class discussions, a few hands go up and the rest of the class waits. [Superstructures](https://www.superstructures.io/) gives every student a way to think, share and learn at the same time, and makes that thinking visible. Students contribute their own ideas, then build on, connect and respond to those of their classmates. As one [high school English teacher](https://www.superstructures.io/) put it, \"even the quietest students' thoughts are heard.\" It was created at [Teaching Lab Studio](https://www.teachinglabstudio.com/), where research-based teaching practices are combined with new technology.\n\nThere are [ten structures](https://www.superstructures.io/structures-guide), each built around a thinking skill: a Venn diagram for comparing and contrasting, a debate for crafting arguments, a noteboard for brainstorming, and others including a web, dot plot, sequence and spectrum. Teachers see every response as it arrives, so they can guide the discussion as it develops, and students earn badges tied to the goals of the lesson. AI helps teachers create a new activity in under a minute. It is free, works for any subject and is used mostly in grades 3 through 12.",
+          "images": [
+            "images/edu-superstructures-english-connect.png",
+            "images/edu-superstructures-science-web.png",
+            "images/edu-superstructures-english-venn.png",
+            "images/edu-superstructures-history-debate.png",
+            "images/edu-superstructures-math-spectrum.png",
+            "images/edu-superstructures-ss-note.png",
+            "images/edu-superstructures-history-dotplot.png",
+            "images/edu-superstructures-science-sequence.png"
+          ],
+          "video": "https://streamable.com/avx0id"
+        },
+        {
+          "name": "iiNNoo",
+          "year": "2026",
+          "description": "AI is becoming part of our daily lives, yet for most people it remains a black box. I made [iiNNoo](https://iinnoo.app/) to open that box. Understanding how AI works is now an important part of digital literacy, and I believe every student can start building that understanding today. Rather than explaining AI from the outside, the lessons have students step through real neural networks one number at a time, with nothing harder than elementary math.\n\nThere are three units, one for each stage of learning. Students make a prediction with forward propagation, trace the error back to what caused it with back propagation, and then update the weights and biases, so they see the network learn from its mistakes. The networks are small enough to show every node and connection, and include a fruit sorter, a spam filter, a delivery time predictor and a weather forecaster. The lessons are free and run in any web browser, with [guides for teachers](https://iinnoo.app/for-teachers/) in elementary, middle and high school. Made with support from [Assembly Code](https://www.assemblycode.org/), a nonprofit incubator for public interest software.",
+          "images": [
+            "images/edu-iinnoo-home.png",
+            "images/edu-iinnoo-1.png",
+            "images/edu-iinnoo-2.png",
+            "images/edu-iinnoo-3.png",
+            "images/edu-iinnoo-5.png"
+          ],
+          "video": null
+        },
+        {
+          "name": "twotwo",
+          "year": "2026",
+          "description": "Many students learn math as rules for moving numbers around. They get the answers right, but can't explain why. I created [twotwo](https://twotwo.app/) so that students build conceptual understanding and fluency together. They still work through the math step by step, but symbols and pictures sit side by side, and every step on the left is reflected on the right. Seeing an equation as a picture gives an abstract idea a tangible form and shows what operations like multiplying and dividing actually mean.\n\nThere are sixteen kinds of visualization, from number lines and area models to algebra tiles and a hanger balance. Students can switch between them, since seeing a concept in several ways helps them recognize the same idea in different forms. A scratchpad lets them work by hand, as they would on paper. The more than 150 lessons for grades 3 through 8 run from times tables to quadratic functions, and teachers can generate their own with AI. A live dashboard shows teachers what each student is thinking, not just their answers. Made with support from [Assembly Code](https://www.assemblycode.org/).",
+          "images": [
+            "images/edu-twotwo-fractions.png",
+            "images/edu-twotwo-area.png",
+            "images/edu-twotwo-algebra.png",
+            "images/edu-twotwo-graph.png",
+            "images/edu-twotwo-quadratic.png",
+            "images/edu-twotwo-tape.png",
+            "images/edu-twotwo-hanger.png",
+            "images/edu-twotwo-scratchpad.png"
+          ],
+          "video": null
+        }
+      ]
+    }
+  ]
+}

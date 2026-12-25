@@ -1,0 +1,34 @@
+{
+  "page": "old-home",
+  "url": "https://www.jaredschiffman.com/home",
+  "title": "OLD HOME — Jared Schiffman",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Welcome to my personal website, as always, under construction.\nYou can find more fully constructed sites of mine here:\n\nwww.potiondesign.com\n\nwww.popplet.com\n\nwww.perchinteractive.com\n\nwww.eeiioo.com\n\nYou can also find me on LinkedIn, on Twitter @jaredschiffman\nand on Instagram @jared_schifman.",
+      "html": "<p>Welcome to my personal website, as always, under construction.<br>You can find more fully constructed sites of mine here:</p><p><a href=\"http://www.potiondesign.com\">www.potiondesign.com</a></p><p><a href=\"http://www.popplet.com\">www.popplet.com</a></p><p><a href=\"http://www.perchinteractive.com\">www.perchinteractive.com</a></p><p><a href=\"https://eeiioo.com/\">www.eeiioo.com</a></p><p>You can also find me on <a href=\"https://www.linkedin.com/pub/jared-schiffman/12/425/260\">LinkedIn</a>, on Twitter @jaredschiffman<br>and on Instagram @jared_schifman.</p>",
+      "links": [
+        {
+          "text": "www.potiondesign.com",
+          "url": "http://www.potiondesign.com"
+        },
+        {
+          "text": "www.popplet.com",
+          "url": "http://www.popplet.com"
+        },
+        {
+          "text": "www.perchinteractive.com",
+          "url": "http://www.perchinteractive.com"
+        },
+        {
+          "text": "www.eeiioo.com",
+          "url": "https://eeiioo.com/"
+        },
+        {
+          "text": "LinkedIn",
+          "url": "https://www.linkedin.com/pub/jared-schiffman/12/425/260"
+        }
+      ]
+    }
+  ]
+}

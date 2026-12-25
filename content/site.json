@@ -1,0 +1,74 @@
+{
+  "title": "Jared Schiffman",
+  "source": "https://www.jaredschiffman.com",
+  "navigation": [
+    {
+      "label": "HOME",
+      "path": "/"
+    },
+    {
+      "label": "PORTFOLIO",
+      "path": "/work"
+    },
+    {
+      "label": "CV",
+      "path": "/page-cv"
+    }
+  ],
+  "pages": [
+    {
+      "file": "content/home.json",
+      "path": "/",
+      "title": "Jared Schiffman",
+      "in_navigation": true
+    },
+    {
+      "file": "content/portfolio.json",
+      "path": "/work",
+      "title": "PORTFOLIO — Jared Schiffman",
+      "in_navigation": true
+    },
+    {
+      "file": "content/cv.json",
+      "path": "/page-cv",
+      "title": "CV — Jared Schiffman",
+      "in_navigation": true
+    },
+    {
+      "file": "content/inspiration.json",
+      "path": "/inspiration",
+      "title": "INSPIRATION — Jared Schiffman",
+      "in_navigation": false
+    },
+    {
+      "file": "content/potion-videos.json",
+      "path": "/potion-videos",
+      "title": "POTION VIDEOS — Jared Schiffman",
+      "in_navigation": false
+    },
+    {
+      "file": "content/perch-videos.json",
+      "path": "/perch-videos",
+      "title": "PERCH VIDEOS — Jared Schiffman",
+      "in_navigation": false
+    },
+    {
+      "file": "content/portfolio-presentation.json",
+      "path": "/portfoliopresentation",
+      "title": "Portfolio-Presentation — Jared Schiffman",
+      "in_navigation": false
+    },
+    {
+      "file": "content/old-home.json",
+      "path": "/home",
+      "title": "OLD HOME — Jared Schiffman",
+      "in_navigation": false
+    },
+    {
+      "file": "content/projects.json",
+      "path": "/portfolio-collection",
+      "title": "Portfolio Collection",
+      "in_navigation": false
+    }
+  ]
+}

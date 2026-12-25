@@ -1,0 +1,447 @@
+{
+  "page": "home",
+  "url": "https://www.jaredschiffman.com/",
+  "title": "Jared Schiffman",
+  "blocks": [
+    {
+      "type": "image",
+      "image": "images/jared-photo-sep22-00002.png",
+      "alt": "",
+      "caption": "",
+      "link": null
+    },
+    {
+      "type": "text",
+      "text": "Hello and welcome.\n\nIf you have arrived at this page, then you already know a little something about me.\n\nI am an MIT Media Lab graduate, creative technologist and serial entrepreneur. I am presently a Cofounder & CEO of Phenomena, a STEM-focused educational technology company. Previously, I cofounded Potion Design (a National Design Award finalist), Popplet and Perch Interactive. I also started a small company named eeiioo to create educational apps for iOS.\n\nI believe that creativity is as essential to engineering as it is to the arts, and that the freedom to invent (and reinvent) is fundamental to the success of every organization.",
+      "html": "<p><strong>Hello and welcome.</strong></p><p>If you have arrived at this page, then you already know a little something about me.</p><p>I am an MIT Media Lab graduate, creative technologist and serial entrepreneur. I am presently a Cofounder &amp; CEO of <a href=\"https://www.phenomena.app\">Phenomena</a>, a STEM-focused educational technology company. Previously, I cofounded <a href=\"https://www.potiondesign.com/\">Potion Design</a> (a National Design Award finalist), <a href=\"https://popplet.com/\">Popplet</a> and <a href=\"https://www.perchinteractive.com/\">Perch Interactive</a>. I also started a small company named <a href=\"https://eeiioo.com/\">eeiioo</a> to create educational apps for iOS.</p><p>I believe that creativity is as essential to engineering as it is to the arts, and that the freedom to invent (and reinvent) is fundamental to the success of every organization.</p>",
+      "links": [
+        {
+          "text": "Phenomena",
+          "url": "https://www.phenomena.app"
+        },
+        {
+          "text": "Potion Design",
+          "url": "https://www.potiondesign.com/"
+        },
+        {
+          "text": "Popplet",
+          "url": "https://popplet.com/"
+        },
+        {
+          "text": "Perch Interactive",
+          "url": "https://www.perchinteractive.com/"
+        },
+        {
+          "text": "eeiioo",
+          "url": "https://eeiioo.com/"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "What do I do?\n\nI like to wear many hats. I wear some of them better than others. Here’s a quick summary.",
+      "html": "<h1>What do I do?</h1><p>I like to wear many hats. I wear some of them better than others. Here’s a quick summary.</p>",
+      "links": []
+    },
+    {
+      "type": "text",
+      "text": "My Best Hats\nCreative Technology Leadership\nExperience Design\nPhysical + Digital Interfaces\nEducational Technology\nInnovation Strategy",
+      "html": "<p><strong>My Best Hats</strong><br>Creative Technology Leadership<br>Experience Design<br>Physical + Digital Interfaces<br>Educational Technology<br>Innovation Strategy</p>",
+      "links": []
+    },
+    {
+      "type": "text",
+      "text": "Second Best Hats\nSoftware Development\nComputer Graphics\nInformation Architecture\nRetail Innovation\nBusiness Development",
+      "html": "<p><strong>Second Best Hats</strong><br>Software Development<br>Computer Graphics<br>Information Architecture<br>Retail Innovation<br>Business Development</p>",
+      "links": []
+    },
+    {
+      "type": "text",
+      "text": "My Other Hats\nStartup Fundraising\nBudgeting & Modeling\nPublic Speaking\nComputer Vision\nIndustrial Design",
+      "html": "<p><strong>My Other Hats<br></strong>Startup Fundraising<br>Budgeting &amp; Modeling<br>Public Speaking<br>Computer Vision<br>Industrial Design</p>",
+      "links": []
+    },
+    {
+      "type": "text",
+      "text": "What have I made?\n\nI have been fortunate to work with and lead teams of exceptional designers and developers. Here are a handful of projects that I am proud to have led the making of:",
+      "html": "<h1>What have I made?</h1><p>I have been fortunate to work with and lead teams of exceptional designers and developers. Here are a handful of projects that I am proud to have led the making of:</p>",
+      "links": []
+    },
+    {
+      "type": "project_grid",
+      "heading": "Featured",
+      "projects": [
+        {
+          "title": "Sunglass Hut Interactive Product Shelves",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://www.perchinteractive.com/sunglass-hut",
+          "image": "images/64-sunglasshut.jpg"
+        },
+        {
+          "title": "Sephora Tap & Try Display",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://www.perchinteractive.com/sephora",
+          "image": "images/screen-shot-2017-09-07-at-3-47-44-pm.png"
+        },
+        {
+          "title": "Macy's Fragrance Bar",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://www.perchinteractive.com/macys-fragrance-in-store",
+          "image": "images/macy-s-perch-cstockton-3894.jpg"
+        },
+        {
+          "title": "Jo Malone Digital Fragrance Cabinet",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://www.perchinteractive.com/go-sport",
+          "image": "images/jm2.jpg"
+        },
+        {
+          "title": "Shoe Display at GoSport (Dubai)",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://www.perchinteractive.com/go-sport",
+          "image": "images/img-4687.jpg"
+        },
+        {
+          "title": "Kate Spade 'Make It Mine' Display",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://www.perchinteractive.com/kate-spade-make-it-mine",
+          "image": "images/kate-spade-make-it-mine.jpg"
+        },
+        {
+          "title": "Athletics Demo",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://www.perchinteractive.com/athletic-products",
+          "image": "images/dsc8799.jpg"
+        },
+        {
+          "title": "Interactive Watch Case",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://www.perchinteractive.com/interactive-retail-display-case",
+          "image": "images/img-9917.jpg"
+        },
+        {
+          "title": "Target Interactive Shelf at STORY",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://vimeo.com/117308984",
+          "image": "images/img-5666.jpg"
+        },
+        {
+          "title": "Droid Experience at the Verizon Store",
+          "description": "",
+          "tags": [],
+          "link": null,
+          "image": "images/2014-11-24-21-09-33-v2-final.jpg"
+        },
+        {
+          "title": "Fragrance Table at Kiehls",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://vimeo.com/49771995",
+          "image": "images/kiehls-use-copy-268.jpg"
+        },
+        {
+          "title": "Skincare Demo",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://vimeo.com/77807181",
+          "image": "images/perch-skin-care.jpg"
+        },
+        {
+          "title": "Seiko Display",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": null,
+          "image": "images/perch-seiko.jpg"
+        },
+        {
+          "title": "Camera Demo",
+          "description": "",
+          "tags": [],
+          "link": "https://vimeo.com/49771998",
+          "image": "images/camera.jpg"
+        },
+        {
+          "title": "Kate Spade Table",
+          "description": "",
+          "tags": [],
+          "link": "https://vimeo.com/133582479",
+          "image": "images/img-4724.jpg"
+        },
+        {
+          "title": "Fragrance Demo",
+          "description": "",
+          "tags": [
+            "Perch"
+          ],
+          "link": "https://vimeo.com/50070831",
+          "image": "images/perch-perfume.jpg"
+        },
+        {
+          "title": "Y = World",
+          "description": "",
+          "tags": [
+            "eeiioo"
+          ],
+          "link": "http://eeiioo.com/yworld",
+          "image": "images/y-world-2.png"
+        },
+        {
+          "title": "Grow Grammar",
+          "description": "",
+          "tags": [
+            "eeiioo"
+          ],
+          "link": "http://eeiioo.com/growgrammar",
+          "image": "images/grow-grammar-1.png"
+        },
+        {
+          "title": "Popplet",
+          "description": "",
+          "tags": [
+            "Popplet"
+          ],
+          "link": "http://popplet.com/",
+          "image": "images/popplet-2.png"
+        },
+        {
+          "title": "Future Energy at the Museum of Science & Industry",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/future-energy/",
+          "image": "images/1-c.jpg"
+        },
+        {
+          "title": "Bell Labs Global Whiteboard",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/globalwhiteboard/",
+          "image": "images/bell-labs.jpg"
+        },
+        {
+          "title": "Map Table at the Brooklyn Navy Yard",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/timetable/",
+          "image": "images/brooklyn-navy-yard.jpg"
+        },
+        {
+          "title": "World That Was Table at the LA Museum of the Holocaust",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/la-museum-holocaust/",
+          "image": "images/lmah.jpg"
+        },
+        {
+          "title": "Reactive Entrance at NOVIY (Moscow)",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/noviy/",
+          "image": "images/projectimage43.jpg"
+        },
+        {
+          "title": "Interactive Dining Tables at NOVIY (Moscow)",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/noviy/",
+          "image": "images/noviy2.jpg"
+        },
+        {
+          "title": "Adour Wine Bar at the St Regis New York",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/tastingtable/",
+          "image": "images/projectimage413.jpg"
+        },
+        {
+          "title": "Clo Wine Bar",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://vimeo.com/48455277",
+          "image": "images/clo.jpg"
+        },
+        {
+          "title": "Inside Your Blood at the Museum of Science & Industry",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/you-the-experience/",
+          "image": "images/projectimage6-263.jpg"
+        },
+        {
+          "title": "Star Spangled Banner Table at the National Museum of American History",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/the-star-spangled-banner/",
+          "image": "images/star-spangled-banner.jpg"
+        },
+        {
+          "title": "Shop Life at The Tenement Museum",
+          "description": "",
+          "tags": [
+            "Potion"
+          ],
+          "link": "https://www.potiondesign.com/project/shop-life/",
+          "image": "images/tenement.jpg"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "What else about me?\n\nFor the especially curious, here’s my life story, not including all the wonderful people I’ve known and learned from along the way.\n\nI grew up in Los Altos, California. No one knew about Los Altos until the Steve Jobs book came out. Their famous garage was in Los Altos. We lived quite close to Xerox Parc, where the mouse, the GUI and the laser printer were all invented.\n\nI attended Pinewood School for every year but third grade. My two great mentors were Benjamin Blake, my elementary school art teacher, and David Foresti, my high school physics teacher.\n\nI majored in Computer Science & Engineering at MIT. That’s Course 6.3 in MIT speak. My minor was in Mathematics. That’s Course 18.\n\nWhile at MIT, I was part of Roadkill Buffet, the premiere improv group of MIT. I designed the logo for the performance group which is still in use today.\n\nFollowing my four years as an undergraduate, I spent two more at the MIT Media Lab, in John Maeda’s Aesthetics & Computation Group. Here’s my personal ACG home page. My master’s thesis on visual programming languages can be found here.\n\nAfter the Media Lab, I taught 9th Grade Math & Physics at High Tech High in San Diego. I left San Diego after realizing that I don’t actually like the beach. I moved to Brooklyn in July 2003. I was 26 years old.\n\nI lived in Park Slope, Brooklyn, for fifteen years — thirteen of those years in the same apartment near 6th Ave and Sterling. I took the Q every day to Canal Street, where both Potion and Perch’s office were located.\n\nI spent my first two years in New York freelancing and building the Pond, which was the world’s first general-purpose round interactive table. During this time, I also joined and then led a sketch comedy troupe which performed at UCB, the PIT and many other seedy comedy venues in lower Manhattan.\n\nIn 2005, I co-founded Potion Design with Phillip Tiongson. Phillip and I were invited to the White House twice (in 2009 and 2010) as finalists for the National Design Award in the category of Interaction Design. Potion also created the first permanent interactive installation at the The Met.\n\nIn 2012, I spun off Perch Interactive from Potion. Perch is a venture-funded startup focused on interactive displays for the retail environment. I filed two patents for Perch, both of which relate to sensing customer interactions with physical products.\n\nIn the fall of 2018, after a delightful month in Porto, I moved to Seattle with my wife and two children. The reason for the move was so that our children would know trees and to be closer to our Amazon deliveries.\n\nI play guitar, though not particularly well. I once did a lot of oil painting. I also know how to unicycle.",
+      "html": "<h1>What else about me?</h1><p>For the especially curious, here’s my life story, not including all the wonderful people I’ve known and learned from along the way.</p><ul><li><p>I grew up in Los Altos, California. No one knew about Los Altos until the Steve Jobs book came out. Their <a href=\"https://www.sanjose.org/listings/steve-jobs-garage\">famous garage</a> was in Los Altos. We lived quite close to <a href=\"https://en.wikipedia.org/wiki/PARC_(company)\">Xerox Parc</a>, where the mouse, the GUI and the laser printer were all invented.</p></li><li><p>I attended <a href=\"https://www.pinewood.edu/\">Pinewood School</a> for every year but third grade. My two great mentors were Benjamin Blake, my elementary school art teacher, and David Foresti, my high school physics teacher. </p></li><li><p>I majored in Computer Science &amp; Engineering at <a href=\"https://web.mit.edu/\">MIT</a>. That’s Course 6.3 in MIT speak. My minor was in Mathematics. That’s Course 18.</p></li><li><p>While at MIT, I was part of <a href=\"http://theater.mit.edu/roadkill.php\">Roadkill Buffet</a>, the premiere improv group of MIT. I designed the logo for the performance group which is still in use today.</p></li><li><p>Following my four years as an undergraduate, I spent two more at the MIT Media Lab, in <a href=\"https://maedastudio.com/\">John Maeda</a>’s <a href=\"https://acg.media.mit.edu/\">Aesthetics &amp; Computation Group</a>. Here’s my personal <a href=\"https://acg.media.mit.edu/people/jarfish/\">ACG home page</a>. My master’s thesis on visual programming languages can be found <a href=\"https://dspace.mit.edu/handle/1721.1/31103\">here</a>.</p></li><li><p>After the Media Lab, I taught 9th Grade Math &amp; Physics at <a href=\"https://www.hightechhigh.org/\">High Tech High</a> in San Diego. I left San Diego after realizing that I don’t actually like the beach. I moved to Brooklyn in July 2003. I was 26 years old.</p></li><li><p>I lived in <a href=\"https://en.wikipedia.org/wiki/Park_Slope\">Park Slope, Brooklyn</a>, for fifteen years — thirteen of those years in the same apartment near 6th Ave and Sterling. I took the Q every day to Canal Street, where both Potion and Perch’s office were located.</p></li><li><p>I spent my first two years in New York freelancing and building <a href=\"https://vimeo.com/48456496\">the Pond</a>, which was the world’s first general-purpose round interactive table. During this time, I also joined and then led a sketch comedy troupe which performed at <a href=\"https://ucbtheatre.com/\">UCB</a>, the <a href=\"https://thepit-nyc.com/\">PIT</a> and many other seedy comedy venues in lower Manhattan.</p></li><li><p>In 2005, I co-founded <a href=\"https://www.potiondesign.com/\">Potion Design</a> with Phillip Tiongson. Phillip and I were invited to the White House twice (in 2009 and 2010) as finalists for the <a href=\"http://archive.cooperhewitt.org/national-design-awards/2009/www.nationaldesignawards.org/2009/honoree/potion.html\">National Design Award</a> in the category of Interaction Design. Potion also created the <a href=\"https://vimeo.com/48455679\">first permanent interactive</a> installation at the The Met.</p></li><li><p>In 2012, I spun off <a href=\"https://www.perchinteractive.com/\">Perch Interactive</a> from Potion. Perch is a venture-funded startup focused on interactive displays for the retail environment. I filed <a href=\"https://patents.justia.com/inventor/jared-schiffman\">two patents</a> for Perch, both of which relate to sensing customer interactions with physical products.</p></li><li><p>In the fall of 2018, after a delightful month in <a href=\"https://en.wikipedia.org/wiki/Porto\">Porto</a>, I moved to Seattle with my wife and two children. The reason for the move was so that our children would know trees and to be closer to our Amazon deliveries.</p></li><li><p>I play guitar, though not particularly well. I once did a lot of oil painting. I also know how to unicycle.</p></li></ul>",
+      "links": [
+        {
+          "text": "famous garage",
+          "url": "https://www.sanjose.org/listings/steve-jobs-garage"
+        },
+        {
+          "text": "Xerox Parc",
+          "url": "https://en.wikipedia.org/wiki/PARC_(company)"
+        },
+        {
+          "text": "Pinewood School",
+          "url": "https://www.pinewood.edu/"
+        },
+        {
+          "text": "MIT",
+          "url": "https://web.mit.edu/"
+        },
+        {
+          "text": "Roadkill Buffet",
+          "url": "http://theater.mit.edu/roadkill.php"
+        },
+        {
+          "text": "John Maeda",
+          "url": "https://maedastudio.com/"
+        },
+        {
+          "text": "Aesthetics & Computation Group",
+          "url": "https://acg.media.mit.edu/"
+        },
+        {
+          "text": "ACG home page",
+          "url": "https://acg.media.mit.edu/people/jarfish/"
+        },
+        {
+          "text": "here",
+          "url": "https://dspace.mit.edu/handle/1721.1/31103"
+        },
+        {
+          "text": "High Tech High",
+          "url": "https://www.hightechhigh.org/"
+        },
+        {
+          "text": "Park Slope, Brooklyn",
+          "url": "https://en.wikipedia.org/wiki/Park_Slope"
+        },
+        {
+          "text": "the Pond",
+          "url": "https://vimeo.com/48456496"
+        },
+        {
+          "text": "UCB",
+          "url": "https://ucbtheatre.com/"
+        },
+        {
+          "text": "PIT",
+          "url": "https://thepit-nyc.com/"
+        },
+        {
+          "text": "Potion Design",
+          "url": "https://www.potiondesign.com/"
+        },
+        {
+          "text": "National Design Award",
+          "url": "http://archive.cooperhewitt.org/national-design-awards/2009/www.nationaldesignawards.org/2009/honoree/potion.html"
+        },
+        {
+          "text": "first permanent interactive",
+          "url": "https://vimeo.com/48455679"
+        },
+        {
+          "text": "Perch Interactive",
+          "url": "https://www.perchinteractive.com/"
+        },
+        {
+          "text": "two patents",
+          "url": "https://patents.justia.com/inventor/jared-schiffman"
+        },
+        {
+          "text": "Porto",
+          "url": "https://en.wikipedia.org/wiki/Porto"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Where can you find me?\n\nYou can find me here on LinkedIn, here on Twitter and here on Instagram. You can also reach me via email at (my first name) @ jaredschiffman.com.",
+      "html": "<h1>Where can you find me?</h1><p>You can find me here on <a href=\"https://www.linkedin.com/in/jared-schiffman-26042512/\">LinkedIn</a>, here on <a href=\"https://twitter.com/jaredschiffman?lang=en\">Twitter</a> and here on <a href=\"https://www.instagram.com/jared.schiffman/?hl=en\">Instagram</a>. You can also reach me via email at (my first name) @ jaredschiffman.com.</p>",
+      "links": [
+        {
+          "text": "LinkedIn",
+          "url": "https://www.linkedin.com/in/jared-schiffman-26042512/"
+        },
+        {
+          "text": "Twitter",
+          "url": "https://twitter.com/jaredschiffman?lang=en"
+        },
+        {
+          "text": "Instagram",
+          "url": "https://www.instagram.com/jared.schiffman/?hl=en"
+        }
+      ]
+    }
+  ]
+}

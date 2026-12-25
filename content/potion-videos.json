@@ -1,0 +1,110 @@
+{
+  "page": "potion-videos",
+  "url": "https://www.jaredschiffman.com/potion-videos",
+  "title": "POTION VIDEOS — Jared Schiffman",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "POTION PORTFOLIO",
+      "html": "<h1><strong> POTION PORTFOLIO</strong></h1>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/188995959",
+      "title": "Future Energy Chicago - Museum of Science and Industry"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/62648636",
+      "title": "Shop Life - Tenement Museum"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/195313865",
+      "title": "NOVIY Interactive Lounge",
+      "thumbnail": "images/noviy.jpg"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/54404490",
+      "title": "Time Table, Brooklyn Navy Yard"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=_uI_4kJCy9E",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48455284",
+      "title": "Memory Pool - Los Angeles Museum of the Holocaust"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=YRi9dvKxyjc",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48456499",
+      "title": "Community Display - Rhode Island School of Design"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48455683",
+      "title": "What's in Your Blood - Museum of Science and Industry"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48468354",
+      "title": "Potion Patterns"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48456505",
+      "title": "Living Wall -  University of Pennsylvania School of Veterinary Medicine"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48456503",
+      "title": "Private Tasting Table - Adour by Alain Ducasse, St. Regis"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48455277",
+      "title": "Clo Wine Bar"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "url": "https://www.youtube.com/watch?v=kkyuSRuLJqQ",
+      "title": null
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48456496",
+      "title": "The Pond - Potion"
+    },
+    {
+      "type": "text",
+      "text": "All videos copyright Potion Design LLC.",
+      "html": "<p>All videos copyright Potion Design LLC.</p>",
+      "links": []
+    }
+  ]
+}

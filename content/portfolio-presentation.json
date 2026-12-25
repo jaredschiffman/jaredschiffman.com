@@ -1,0 +1,129 @@
+{
+  "page": "portfolio-presentation",
+  "url": "https://www.jaredschiffman.com/portfoliopresentation",
+  "title": "Portfolio-Presentation — Jared Schiffman",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "CAREER",
+      "html": "<h1> CAREER</h1>",
+      "links": []
+    },
+    {
+      "type": "text",
+      "text": "MIT\n\nMIT MEDIA LAB\n\nHIGH TECH HIGH\n\nPOTION\n\nPERCH\n\nPOPPLET",
+      "html": "<p>MIT<br><br>MIT MEDIA LAB<br><br>HIGH TECH HIGH<br><br>POTION<br><br>PERCH<br><br>POPPLET</p><p><br></p>",
+      "links": []
+    },
+    {
+      "type": "text",
+      "text": "1995-1999\n\n1999-2001\n\n2001-2003\n\n2005-2012\n\n2012-2019\n\n2010-PRESENT",
+      "html": "<p>1995-1999<br><br>1999-2001<br><br>2001-2003<br><br>2005-2012<br><br>2012-2019<br><br>2010-PRESENT</p>",
+      "links": []
+    },
+    {
+      "type": "text",
+      "text": "MIT MEDIA LAB",
+      "html": "<h1>MIT MEDIA LAB</h1>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/398424884",
+      "title": "Jared Schiffman's Thesis - MIT Media Lab",
+      "thumbnail": "images/reverie1.jpg"
+    },
+    {
+      "type": "text",
+      "text": "POTION",
+      "html": "<h1>POTION</h1>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/47327001",
+      "title": "Potion Reel 2011 HD",
+      "thumbnail": "images/potion-msi.jpg"
+    },
+    {
+      "type": "text",
+      "text": "PERCH",
+      "html": "<h1>PERCH</h1>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/90080760",
+      "title": "PERCH REEL 2014",
+      "thumbnail": "images/perch-perfume-image.jpg"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/260328232",
+      "title": "Perch Reel",
+      "thumbnail": "images/perch-sgh-image.jpg"
+    },
+    {
+      "type": "text",
+      "text": "ADOUR",
+      "html": "<h1>ADOUR</h1>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48456503",
+      "title": "Private Tasting Table - Adour by Alain Ducasse, St. Regis",
+      "thumbnail": "images/adour-image.jpg"
+    },
+    {
+      "type": "text",
+      "text": "MEMORY POOL",
+      "html": "<h1>MEMORY POOL</h1>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/48455284",
+      "title": "Memory Pool - Los Angeles Museum of the Holocaust",
+      "thumbnail": "images/potion-memory-pool.jpg"
+    },
+    {
+      "type": "text",
+      "text": "JO MALONE",
+      "html": "<h1>JO MALONE</h1>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/179194139",
+      "title": "PERCH-JM Clio Video",
+      "thumbnail": "images/jo-malone-2.jpg"
+    },
+    {
+      "type": "text",
+      "text": "INTERACTIVE WATCH CASE",
+      "html": "<h1>INTERACTIVE WATCH CASE</h1>",
+      "links": []
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "url": "https://vimeo.com/259242273",
+      "title": "Perch Watch & Jewelry Case",
+      "thumbnail": "images/perch-watch-case-image-2.jpg"
+    },
+    {
+      "type": "text",
+      "text": "THANK YOU",
+      "html": "<h1>THANK YOU</h1>",
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "page": "projects",
+  "url": "https://www.jaredschiffman.com/portfolio-collection",
+  "projects": [
+    {
+      "title": "Sunglass Hut Interactive Product Shelves",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://www.perchinteractive.com/sunglass-hut",
+      "image": "images/64-sunglasshut.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Sephora Tap & Try Display",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://www.perchinteractive.com/sephora",
+      "image": "images/screen-shot-2017-09-07-at-3-47-44-pm.png",
+      "on_homepage": true
+    },
+    {
+      "title": "Macy's Fragrance Bar",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://www.perchinteractive.com/macys-fragrance-in-store",
+      "image": "images/macy-s-perch-cstockton-3894.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Jo Malone Digital Fragrance Cabinet",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://www.perchinteractive.com/go-sport",
+      "image": "images/jm2.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Shoe Display at GoSport (Dubai)",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://www.perchinteractive.com/go-sport",
+      "image": "images/img-4687.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Kate Spade 'Make It Mine' Display",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://www.perchinteractive.com/kate-spade-make-it-mine",
+      "image": "images/kate-spade-make-it-mine.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Athletics Demo",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://www.perchinteractive.com/athletic-products",
+      "image": "images/dsc8799.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Interactive Watch Case",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://www.perchinteractive.com/interactive-retail-display-case",
+      "image": "images/img-9917.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Target Interactive Shelf at STORY",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://vimeo.com/117308984",
+      "image": "images/img-5666.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Droid Experience at the Verizon Store",
+      "description": "",
+      "tags": [],
+      "link": null,
+      "image": "images/2014-11-24-21-09-33-v2-final.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Fragrance Table at Kiehls",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://vimeo.com/49771995",
+      "image": "images/kiehls-use-copy-268.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Skincare Demo",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://vimeo.com/77807181",
+      "image": "images/perch-skin-care.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Seiko Display",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": null,
+      "image": "images/perch-seiko.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Camera Demo",
+      "description": "",
+      "tags": [],
+      "link": "https://vimeo.com/49771998",
+      "image": "images/camera.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Kate Spade Table",
+      "description": "",
+      "tags": [],
+      "link": "https://vimeo.com/133582479",
+      "image": "images/img-4724.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Fragrance Demo",
+      "description": "",
+      "tags": [
+        "Perch"
+      ],
+      "link": "https://vimeo.com/50070831",
+      "image": "images/perch-perfume.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Y = World",
+      "description": "",
+      "tags": [
+        "eeiioo"
+      ],
+      "link": "http://eeiioo.com/yworld",
+      "image": "images/y-world-2.png",
+      "on_homepage": true
+    },
+    {
+      "title": "Grow Grammar",
+      "description": "",
+      "tags": [
+        "eeiioo"
+      ],
+      "link": "http://eeiioo.com/growgrammar",
+      "image": "images/grow-grammar-1.png",
+      "on_homepage": true
+    },
+    {
+      "title": "Popplet",
+      "description": "",
+      "tags": [
+        "Popplet"
+      ],
+      "link": "http://popplet.com/",
+      "image": "images/popplet-2.png",
+      "on_homepage": true
+    },
+    {
+      "title": "Future Energy at the Museum of Science & Industry",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/future-energy/",
+      "image": "images/1-c.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Bell Labs Global Whiteboard",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/globalwhiteboard/",
+      "image": "images/bell-labs.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Map Table at the Brooklyn Navy Yard",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/timetable/",
+      "image": "images/brooklyn-navy-yard.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "World That Was Table at the LA Museum of the Holocaust",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/la-museum-holocaust/",
+      "image": "images/lmah.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Reactive Entrance at NOVIY (Moscow)",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/noviy/",
+      "image": "images/projectimage43.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Interactive Dining Tables at NOVIY (Moscow)",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/noviy/",
+      "image": "images/noviy2.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Adour Wine Bar at the St Regis New York",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/tastingtable/",
+      "image": "images/projectimage413.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Clo Wine Bar",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://vimeo.com/48455277",
+      "image": "images/clo.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Inside Your Blood at the Museum of Science & Industry",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/you-the-experience/",
+      "image": "images/projectimage6-263.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Star Spangled Banner Table at the National Museum of American History",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/the-star-spangled-banner/",
+      "image": "images/star-spangled-banner.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "Shop Life at The Tenement Museum",
+      "description": "",
+      "tags": [
+        "Potion"
+      ],
+      "link": "https://www.potiondesign.com/project/shop-life/",
+      "image": "images/tenement.jpg",
+      "on_homepage": true
+    },
+    {
+      "title": "",
+      "description": "",
+      "tags": [],
+      "link": null,
+      "image": "images/plate4.png",
+      "on_homepage": false
+    },
+    {
+      "title": "",
+      "description": "",
+      "tags": [],
+      "link": null,
+      "image": "images/spacenet.png",
+      "on_homepage": false
+    },
+    {
+      "title": "",
+      "description": "",
+      "tags": [],
+      "link": null,
+      "image": "images/nemulator.png",
+      "on_homepage": false
+    },
+    {
+      "title": "",
+      "description": "",
+      "tags": [],
+      "link": null,
+      "image": "images/reverie.png",
+      "on_homepage": false
+    },
+    {
+      "title": "",
+      "description": "",
+      "tags": [],
+      "link": null,
+      "image": "images/turing.png",
+      "on_homepage": false
+    },
+    {
+      "title": "",
+      "description": "",
+      "tags": [],
+      "link": null,
+      "image": "images/honey.png",
+      "on_homepage": false
+    },
+    {
+      "title": "",
+      "description": "",
+      "tags": [],
+      "link": null,
+      "image": "images/scratch.png",
+      "on_homepage": false
+    }
+  ]
+}
